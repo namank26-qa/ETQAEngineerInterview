@@ -1,0 +1,12 @@
+.........Console Logs.........
+
+[2026-12-20T19:25:38.713Z] [INFO] Navigating to Retirement Calculator
+[2026-12-20T19:25:42.880Z] [INFO] Default Values Modal opened.
+[2026-12-20T19:25:44.944Z] [INFO] Selecting Inflation adjustment as: Yes
+[2026-12-20T19:25:46.685Z] [PASS] Default values saved successfully
+Heading of page: [object Promise]
+[2026-12-20T19:25:46.747Z] [PASS] Updated default calculator values saved successfully
+[2026-12-20T19:25:46.749Z] [ERROR] Test failed: undefined
+[object Object]
+Screenshot saved: D:\IntelliJProjects\ETQAInterviewAutomation\screenshots\FAILED_undefined_2026-12-20T19-25-46-749Z.png
+F

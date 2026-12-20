@@ -1,0 +1,22 @@
+[
+  {
+    "testCase": "Fill the default values with non including inflation adjustment",
+    "scenario": "noInflationAdjustment",
+    "additionalIncome": "10000",
+    "retirementDuration": "20",
+    "includeInflationChoice": "No",
+    "finalPostRetirementAnnualIncome": "70",
+    "preRetirementROI": "12",
+    "postRetirementROI": "10"
+  },
+  {
+    "testCase": "Fill the default values with including inflation adjustment",
+    "scenario": "inflationAdjustmentYes",
+    "additionalIncome": "40000",
+    "retirementDuration": "30",
+    "includeInflationChoice": "Yes",
+    "finalPostRetirementAnnualIncome": "75",
+    "preRetirementROI": "8",
+    "postRetirementROI": "6"
+  }
+]

@@ -1,0 +1,10 @@
+.........Console Logs.........
+
+Current Income entered: $25,000
+Spouse Income entered: $0
+Retirement Savings Balance entered: $10,000
+Heading of page: [object Promise]
+Results Heading text: Results
+Test failed: undefined
+Failure reason: Expected '' to be 'Pre-retirement calculator'.
+F

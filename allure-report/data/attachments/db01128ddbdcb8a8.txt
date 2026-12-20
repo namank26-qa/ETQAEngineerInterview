@@ -1,0 +1,6 @@
+.........Console Logs.........
+
+Current Income entered: $95,000
+Retirement Savings Balance entered: $40,000
+Results Heading text: Results
+.

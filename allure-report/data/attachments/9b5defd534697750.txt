@@ -1,0 +1,8 @@
+.........Console Logs.........
+
+Current Income entered: $85,000
+Spouse Income entered: $50,000
+Retirement Savings Balance entered: $50,000
+Social Security Override Amount entered: $4,500
+Results Heading text: Results
+.

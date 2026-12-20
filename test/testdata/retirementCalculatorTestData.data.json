@@ -1,0 +1,73 @@
+[
+  {
+    "testCase": "Verify retirement calculator submission with Social Security benefits",
+    "scenario": "withSocialBenefits",
+    "currentAge": "30",
+    "retirementAge": "65",
+    "currentIncome": 85000,
+    "spouseIncome": 50000,
+    "currentSavings": 50000,
+    "annualSavings": "5000",
+    "savingsIncreaseRate": "2.5",
+    "socialSecurityBenefits": "Yes",
+    "maritalStatus": "Single",
+    "socialSecurityOverrideAmount": 4500
+  },
+  {
+    "testCase": "Verify retirement calculator submission only filling required details.",
+    "scenario": "onlyRequiredFields",
+    "currentAge": "34",
+    "retirementAge": "62",
+    "currentIncome": 95000,
+    "spouseIncome": 50000,
+    "currentSavings": 40000,
+    "annualSavings": "5000",
+    "savingsIncreaseRate": "2.5",
+    "socialSecurityBenefits": "Yes",
+    "maritalStatus": "Single",
+    "socialSecurityOverrideAmount": 4500
+  },
+  {
+    "testCase": "Verify retirement calculator submission leaving required details empty.",
+    "scenario": "requiredFieldsEmpty",
+    "currentAge": "34",
+    "retirementAge": "62",
+    "currentIncome": 95000,
+    "spouseIncome": 50000,
+    "currentSavings": 40000,
+    "annualSavings": "5000",
+    "savingsIncreaseRate": "2.5",
+    "socialSecurityBenefits": "Yes",
+    "maritalStatus": "Single",
+    "socialSecurityOverrideAmount": 4500
+  },
+  {
+    "testCase": "Verify retirement calculator submission without Social Security Benefits and adjusting Default values.",
+    "scenario": "defaultValues",
+    "currentAge": "25",
+    "retirementAge": "60",
+    "currentIncome": 25000,
+    "spouseIncome": 0,
+    "currentSavings": 10000,
+    "annualSavings": "15",
+    "savingsIncreaseRate": "1",
+    "socialSecurityBenefits": "No",
+    "maritalStatus": "Single",
+    "socialSecurityOverrideAmount": 4500
+
+  },
+  {
+    "testCase": "Verify field values with boundary values in Retirement Calculator",
+    "scenario": "fieldValueAnalysis",
+    "currentAge": "75",
+    "retirementAge": "65",
+    "currentIncome": 0,
+    "spouseIncome": 0,
+    "currentSavings": 0,
+    "annualSavings": "0",
+    "savingsIncreaseRate": "0",
+    "socialSecurityBenefits": "No",
+    "maritalStatus": "Married",
+    "socialSecurityOverrideAmount": 0
+  }
+]

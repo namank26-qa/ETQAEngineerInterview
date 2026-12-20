@@ -1,0 +1,8 @@
+.........Console Logs.........
+
+[2026-12-20T19:49:57.026Z] [INFO] Navigating to Retirement Calculator
+[2026-12-20T19:50:02.845Z] [PASS] Social Security fields toggle correctly
+[2026-12-20T19:50:02.855Z] [ERROR] Test failed: undefined
+[object Object]
+Screenshot saved: D:\IntelliJProjects\ETQAInterviewAutomation\screenshots\FAILED_undefined_2026-12-20T19-50-02-857Z.png
+F
