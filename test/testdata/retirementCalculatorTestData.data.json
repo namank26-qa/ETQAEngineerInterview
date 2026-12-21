@@ -69,5 +69,33 @@
     "socialSecurityBenefits": "No",
     "maritalStatus": "Married",
     "socialSecurityOverrideAmount": 0
+  },
+  {
+    "testCase": "Keeping the current age == retirement age.",
+    "scenario": "sameCurrentRetirementAge",
+    "currentAge": "65",
+    "retirementAge": "65",
+    "currentIncome": 70000,
+    "spouseIncome": 0,
+    "currentSavings": 900000,
+    "annualSavings": "8",
+    "savingsIncreaseRate": "4",
+    "socialSecurityBenefits": "No",
+    "maritalStatus": "Married",
+    "socialSecurityOverrideAmount": 0
+  },
+  {
+    "testCase": "Keeping the current age == retirement age.",
+    "scenario": "inputDecimalValues",
+    "currentAge": "25",
+    "retirementAge": "65",
+    "currentIncome": 78000.35,
+    "spouseIncome": 1535.24,
+    "currentSavings": 90000.26,
+    "annualSavings": "8.5",
+    "savingsIncreaseRate": "4.4",
+    "socialSecurityBenefits": "No",
+    "maritalStatus": "Married",
+    "socialSecurityOverrideAmount": 741.36
   }
 ]

@@ -343,3 +343,58 @@ Error: Exception occurred in Marital Status: element ("//fieldset[@id="marital-s
 [2026-12-21T08:43:28.286Z] [PASS] Social Security fields toggle correctly
 [2026-12-21T08:43:28.290Z] [ERROR] Test failed: should dynamically hide and display fields when toggle is changed
 [object Object]
+[2026-12-21T11:30:26.930Z] [INFO] Navigating to Retirement Calculator
+[2026-12-21T11:30:37.957Z] [INFO] Rejecting Optional Cookies
+[2026-12-21T11:30:40.968Z] [INFO] Verifying the error alert generated after leaving required fields empty.
+[2026-12-21T11:30:41.268Z] [PASS] Required fields empty error alert verified.
+[2026-12-21T11:30:41.269Z] [PASS] Test passed: Verify retirement calculator submission leaving required details empty.
+[2026-12-21T11:30:41.310Z] [INFO] Navigating to Retirement Calculator
+[2026-12-21T11:30:45.015Z] [INFO] Passing current age > retirement age.
+[2026-12-21T11:30:45.747Z] [INFO] Passing the 0 for fields like income, saving balance, rate
+[2026-12-21T11:30:48.128Z] [INFO] Marital Status selected: Married
+[2026-12-21T11:30:58.167Z] [ERROR] Test failed: Verify field values with boundary values in Retirement Calculator
+Error: Exception occurred in Marital Status: element ("//fieldset[@id="marital-status-toggle-group"]//label[normalize-space(text())="Married"]") still not displayed after 10000ms
+    at ExceptionUtility.handleException (D:\IntelliJProjects\ETQAInterviewAutomation\test\utils\exceptionUtility.utils.ts:17:15)
+    at RetirementCalculator.selectMaritalStatus (D:\IntelliJProjects\ETQAInterviewAutomation\test\pageobjects\retirementCalc.page.ts:270:30)
+    at async UserContext.<anonymous> (D:\IntelliJProjects\ETQAInterviewAutomation\test\specs\retirementCalcNegativeTest.e2e.ts:52:13)
+    at async UserContext.executeAsync (D:\IntelliJProjects\ETQAInterviewAutomation\node_modules\@wdio\utils\build\index.js:1567:20)
+    at async UserContext.testFrameworkFnWrapper (D:\IntelliJProjects\ETQAInterviewAutomation\node_modules\@wdio\utils\build\index.js:1733:14)
+[2026-12-21T11:31:00.513Z] [INFO] Navigating to Retirement Calculator
+[2026-12-21T11:31:06.275Z] [INFO] Passing current age > retirement age.
+[2026-12-21T11:31:09.130Z] [INFO] Marital Status selected: Married
+[2026-12-21T11:31:19.160Z] [ERROR] Test failed: Keeping the current age == retirement age.
+Error: Exception occurred in Marital Status: element ("//fieldset[@id="marital-status-toggle-group"]//label[normalize-space(text())="Married"]") still not displayed after 10000ms
+    at ExceptionUtility.handleException (D:\IntelliJProjects\ETQAInterviewAutomation\test\utils\exceptionUtility.utils.ts:17:15)
+    at RetirementCalculator.selectMaritalStatus (D:\IntelliJProjects\ETQAInterviewAutomation\test\pageobjects\retirementCalc.page.ts:270:30)
+    at async UserContext.<anonymous> (D:\IntelliJProjects\ETQAInterviewAutomation\test\specs\retirementCalcNegativeTest.e2e.ts:84:13)
+    at async UserContext.executeAsync (D:\IntelliJProjects\ETQAInterviewAutomation\node_modules\@wdio\utils\build\index.js:1567:20)
+    at async UserContext.testFrameworkFnWrapper (D:\IntelliJProjects\ETQAInterviewAutomation\node_modules\@wdio\utils\build\index.js:1733:14)
+[2026-12-21T11:31:20.785Z] [INFO] Navigating to Retirement Calculator
+[2026-12-21T11:31:25.414Z] [INFO] Passing decimal values for income fields.
+[2026-12-21T11:31:28.582Z] [INFO] Marital Status selected: Married
+[2026-12-21T11:31:38.613Z] [ERROR] Test failed: Keeping the current age == retirement age.
+Error: Exception occurred in Marital Status: element ("//fieldset[@id="marital-status-toggle-group"]//label[normalize-space(text())="Married"]") still not displayed after 10000ms
+    at ExceptionUtility.handleException (D:\IntelliJProjects\ETQAInterviewAutomation\test\utils\exceptionUtility.utils.ts:17:15)
+    at RetirementCalculator.selectMaritalStatus (D:\IntelliJProjects\ETQAInterviewAutomation\test\pageobjects\retirementCalc.page.ts:270:30)
+    at async UserContext.<anonymous> (D:\IntelliJProjects\ETQAInterviewAutomation\test\specs\retirementCalcNegativeTest.e2e.ts:118:13)
+    at async UserContext.executeAsync (D:\IntelliJProjects\ETQAInterviewAutomation\node_modules\@wdio\utils\build\index.js:1567:20)
+    at async UserContext.testFrameworkFnWrapper (D:\IntelliJProjects\ETQAInterviewAutomation\node_modules\@wdio\utils\build\index.js:1733:14)
+[2026-12-21T11:35:07.794Z] [INFO] Navigating to Retirement Calculator
+[2026-12-21T11:35:34.039Z] [INFO] Rejecting Optional Cookies
+[2026-12-21T11:35:37.434Z] [INFO] Verifying the error alert generated after leaving required fields empty.
+[2026-12-21T11:35:37.680Z] [PASS] Required fields empty error alert verified.
+[2026-12-21T11:35:37.681Z] [PASS] Test passed: Verify retirement calculator submission leaving required details empty.
+[2026-12-21T11:35:37.712Z] [INFO] Navigating to Retirement Calculator
+[2026-12-21T11:35:41.898Z] [INFO] Passing current age > retirement age.
+[2026-12-21T11:35:42.485Z] [INFO] Passing the 0 for fields like income, saving balance, rate
+[2026-12-21T11:35:44.647Z] [INFO] Verifying the error alert for Invalid age input.
+[2026-12-21T11:35:44.700Z] [PASS] Error alert for invalid age input verified
+[2026-12-21T11:35:44.741Z] [PASS] Test passed: Verify field values with boundary values in Retirement Calculator
+[2026-12-21T11:35:44.748Z] [INFO] Navigating to Retirement Calculator
+[2026-12-21T11:35:51.817Z] [INFO] Passing current age > retirement age.
+[2026-12-21T11:35:55.683Z] [INFO] Verifying the error alert for Invalid age input.
+[2026-12-21T11:35:55.765Z] [PASS] Error alert for invalid age input verified
+[2026-12-21T11:35:55.961Z] [PASS] Test passed: Keeping the current age == retirement age.
+[2026-12-21T11:35:55.988Z] [INFO] Navigating to Retirement Calculator
+[2026-12-21T11:35:59.714Z] [INFO] Passing decimal values for income fields.
+[2026-12-21T11:36:02.387Z] [PASS] Test passed: Keeping the current age == retirement age.
