@@ -1,0 +1,12 @@
+.........Console Logs.........
+
+[2026-12-21T07:22:35.189Z] [INFO] Navigating to Retirement Calculator
+Current Income entered: $85,000
+Spouse Income entered: $50,000
+Retirement Savings Balance entered: $50,000
+Screenshot saved: D:\IntelliJProjects\ETQAInterviewAutomation\screenshots\Social_Security_Fields_Displayed_2026-12-21T07-22-46-368Z.png
+[2026-12-21T07:22:46.828Z] [INFO] Marital Status selected: Single
+Social Security Override Amount entered: $4,500
+Results Heading text: Results
+[2026-12-21T07:22:48.508Z] [PASS] Test passed: Verify retirement calculator submission with Social Security benefits
+.

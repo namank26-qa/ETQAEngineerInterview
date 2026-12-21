@@ -11,7 +11,7 @@ describe('Securian Retirement Calculator: Page check', () => {
         Logger.info('Rejecting Optional Cookies');
         await RetirementCalculator.rejectCookies();
 
-        Logger.info('Verifying ');
+        Logger.info('Verifying Retirement Calculator page heading');
         const actualHeading = await RetirementCalculator.getPageHeading();
         await expect(actualHeading).toBe("Pre-retirement calculator");
         Logger.pass('Retirement Calculator Heading verified successfully');

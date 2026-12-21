@@ -1,5 +1,6 @@
 import ScreenshotUtility from './test/utils/screenshotUtility.js';
 import Logger from './test/utils/logger.js';
+import TIMEOUTS from './test/constants/timeouts.js';
 export const config: WebdriverIO.Config = {
     //
     // ====================
@@ -91,11 +92,11 @@ export const config: WebdriverIO.Config = {
      baseUrl: 'https://www.securian.com',
     //
     // Default timeout for all waitFor* commands.
-    waitforTimeout: 10000,
+    waitforTimeout: TIMEOUTS.ELEMENT_WAIT,
     //
     // Default timeout in milliseconds for request
     // if browser driver or grid doesn't send response
-    connectionRetryTimeout: 120000,
+    connectionRetryTimeout: TIMEOUTS.CONNECTION_RETRY,
     //
     // Default request retries count
     connectionRetryCount: 3,
@@ -154,7 +155,7 @@ export const config: WebdriverIO.Config = {
     // Options to be passed to Jasmine.
     jasmineOpts: {
         // Jasmine default timeout
-        defaultTimeoutInterval: 60000,
+        defaultTimeoutInterval: TIMEOUTS.TEST_EXECUTION,
         //
         // The Jasmine framework allows interception of each assertion in order to log the state of the application
         // or website depending on the result. For example, it is pretty handy to take a screenshot every time
@@ -259,14 +260,15 @@ export const config: WebdriverIO.Config = {
      * @param {object}  result.retries   information about spec related retries, e.g. `{ attempts: 0, limit: 0 }`
      */
      afterTest: async function(test, context, { error, passed}) {
+        const testName = test.description || 'Unknown Test';
         if (!passed) {
-            Logger.error(`Test failed: ${test.title}`, error);
+            Logger.error(`Test failed: ${testName}`, error);
             await ScreenshotUtility.captureScreenshot(
-                `FAILED_${test.title}`
+                `FAILED_${testName}`
             );
         }
         else{
-            Logger.pass(`Test passed: ${test.title}`);
+            Logger.pass(`Test passed: ${testName}`);
         }
      },
 

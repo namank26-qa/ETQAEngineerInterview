@@ -100,3 +100,195 @@ Error: Exception occurred in Marital Status: element ("//fieldset[@id="marital-s
     at async UserContext.<anonymous> (D:\IntelliJProjects\ETQAInterviewAutomation\test\specs\retirementCalcTest.e2e.ts:222:13)
     at async UserContext.executeAsync (D:\IntelliJProjects\ETQAInterviewAutomation\node_modules\@wdio\utils\build\index.js:1567:20)
     at async UserContext.testFrameworkFnWrapper (D:\IntelliJProjects\ETQAInterviewAutomation\node_modules\@wdio\utils\build\index.js:1733:14)
+[2026-12-21T05:00:41.662Z] [INFO] Navigating to Retirement Calculator
+[2026-12-21T05:00:51.150Z] [INFO] Rejecting Optional Cookies
+[2026-12-21T05:00:53.866Z] [INFO] Default Values Modal opened.
+[2026-12-21T05:00:54.168Z] [PASS] Default calculator values modal opened successfully
+[2026-12-21T05:00:54.169Z] [PASS] Test passed: undefined
+[2026-12-21T05:00:54.196Z] [INFO] Navigating to Retirement Calculator
+[2026-12-21T05:01:02.245Z] [INFO] Default Values Modal opened.
+[2026-12-21T05:01:07.370Z] [PASS] Default values modal closed successfully using Cancel
+[2026-12-21T05:01:07.371Z] [PASS] Test passed: undefined
+[2026-12-21T05:01:07.385Z] [INFO] Navigating to Retirement Calculator
+[2026-12-21T05:01:12.149Z] [INFO] Default Values Modal opened.
+[2026-12-21T05:01:13.130Z] [INFO] Selecting Inflation adjustment as: Yes
+[2026-12-21T05:01:15.276Z] [PASS] Default values saved successfully
+[2026-12-21T05:01:15.333Z] [PASS] Updated default calculator values saved successfully
+[2026-12-21T05:01:15.335Z] [ERROR] Test failed: undefined
+[object Object]
+[2026-12-21T05:01:23.015Z] [INFO] Navigating to Retirement Calculator
+[2026-12-21T05:01:34.811Z] [INFO] Rejecting Optional Cookies
+[2026-12-21T05:01:35.062Z] [INFO] Verifying 
+[2026-12-21T05:01:35.192Z] [PASS] Retirement Calculator Heading verified successfully
+[2026-12-21T05:01:35.193Z] [PASS] Test passed: undefined
+[2026-12-21T05:01:35.209Z] [INFO] Navigating to Retirement Calculator
+[2026-12-21T05:01:43.928Z] [INFO] Marital Status selected: Single
+[2026-12-21T05:01:45.378Z] [PASS] Test passed: undefined
+[2026-12-21T05:01:45.401Z] [INFO] Navigating to Retirement Calculator
+[2026-12-21T05:01:51.444Z] [INFO] Marital Status selected: Single
+[2026-12-21T05:01:52.716Z] [PASS] Test passed: undefined
+[2026-12-21T05:01:52.728Z] [INFO] Navigating to Retirement Calculator
+[2026-12-21T05:01:59.288Z] [PASS] Test passed: undefined
+[2026-12-21T05:01:59.301Z] [INFO] Navigating to Retirement Calculator
+[2026-12-21T05:02:07.585Z] [INFO] Selecting Inflation adjustment as: No
+[2026-12-21T05:02:09.285Z] [PASS] Default values saved successfully
+[2026-12-21T05:02:10.408Z] [PASS] Test passed: undefined
+[2026-12-21T05:02:10.436Z] [INFO] Navigating to Retirement Calculator
+[2026-12-21T05:02:14.853Z] [PASS] Test passed: undefined
+[2026-12-21T05:02:14.881Z] [INFO] Navigating to Retirement Calculator
+[2026-12-21T05:02:20.008Z] [PASS] Social Security fields toggle correctly
+[2026-12-21T05:02:20.011Z] [ERROR] Test failed: undefined
+[object Object]
+[2026-12-21T05:02:20.408Z] [INFO] Navigating to Retirement Calculator
+[2026-12-21T05:02:26.577Z] [INFO] Marital Status selected: Married
+[2026-12-21T05:02:36.606Z] [ERROR] Test failed: undefined
+Error: Exception occurred in Marital Status: element ("//fieldset[@id="marital-status-toggle-group"]//label[normalize-space(text())="Married"]") still not displayed after 10000ms
+    at ExceptionUtility.handleException (D:\IntelliJProjects\ETQAInterviewAutomation\test\utils\exceptionUtility.utils.ts:17:15)
+    at RetirementCalculator.selectMaritalStatus (D:\IntelliJProjects\ETQAInterviewAutomation\test\pageobjects\retirementCalc.page.ts:269:30)
+    at async UserContext.<anonymous> (D:\IntelliJProjects\ETQAInterviewAutomation\test\specs\retirementCalcTest.e2e.ts:222:13)
+    at async UserContext.executeAsync (D:\IntelliJProjects\ETQAInterviewAutomation\node_modules\@wdio\utils\build\index.js:1567:20)
+    at async UserContext.testFrameworkFnWrapper (D:\IntelliJProjects\ETQAInterviewAutomation\node_modules\@wdio\utils\build\index.js:1733:14)
+[2026-12-21T07:01:27.551Z] [INFO] Navigating to Retirement Calculator
+[2026-12-21T07:02:04.856Z] [INFO] Rejecting Optional Cookies
+[2026-12-21T07:02:05.712Z] [INFO] Default Values Modal opened.
+[2026-12-21T07:02:06.357Z] [PASS] Default calculator values modal opened successfully
+[2026-12-21T07:02:06.361Z] [PASS] Test passed: undefined
+[2026-12-21T07:02:06.405Z] [INFO] Navigating to Retirement Calculator
+[2026-12-21T07:02:24.564Z] [INFO] Default Values Modal opened.
+[2026-12-21T07:02:28.808Z] [PASS] Default values modal closed successfully using Cancel
+[2026-12-21T07:02:28.809Z] [PASS] Test passed: undefined
+[2026-12-21T07:02:28.825Z] [INFO] Navigating to Retirement Calculator
+[2026-12-21T07:02:32.785Z] [INFO] Default Values Modal opened.
+[2026-12-21T07:02:34.033Z] [INFO] Selecting Inflation adjustment as: Yes
+[2026-12-21T07:02:35.816Z] [PASS] Default values saved successfully
+[2026-12-21T07:02:35.885Z] [PASS] Updated default calculator values saved successfully
+[2026-12-21T07:02:35.887Z] [ERROR] Test failed: undefined
+[object Object]
+[2026-12-21T07:02:43.713Z] [INFO] Navigating to Retirement Calculator
+[2026-12-21T07:03:13.944Z] [INFO] Rejecting Optional Cookies
+[2026-12-21T07:03:14.443Z] [INFO] Verifying 
+[2026-12-21T07:03:14.538Z] [PASS] Retirement Calculator Heading verified successfully
+[2026-12-21T07:03:14.545Z] [PASS] Test passed: undefined
+[2026-12-21T07:03:14.567Z] [INFO] Navigating to Retirement Calculator
+[2026-12-21T07:03:21.910Z] [INFO] Marital Status selected: Single
+[2026-12-21T07:03:23.290Z] [PASS] Test passed: undefined
+[2026-12-21T07:03:23.318Z] [INFO] Navigating to Retirement Calculator
+[2026-12-21T07:03:29.843Z] [INFO] Marital Status selected: Single
+[2026-12-21T07:03:32.440Z] [PASS] Test passed: undefined
+[2026-12-21T07:03:32.455Z] [INFO] Navigating to Retirement Calculator
+[2026-12-21T07:03:38.070Z] [PASS] Test passed: undefined
+[2026-12-21T07:03:38.082Z] [INFO] Navigating to Retirement Calculator
+[2026-12-21T07:03:47.381Z] [INFO] Selecting Inflation adjustment as: No
+[2026-12-21T07:03:49.130Z] [PASS] Default values saved successfully
+[2026-12-21T07:03:50.308Z] [PASS] Test passed: undefined
+[2026-12-21T07:03:50.327Z] [INFO] Navigating to Retirement Calculator
+[2026-12-21T07:03:54.526Z] [PASS] Test passed: undefined
+[2026-12-21T07:03:54.549Z] [INFO] Navigating to Retirement Calculator
+[2026-12-21T07:04:02.815Z] [PASS] Social Security fields toggle correctly
+[2026-12-21T07:04:02.820Z] [ERROR] Test failed: undefined
+[object Object]
+[2026-12-21T07:04:03.211Z] [INFO] Navigating to Retirement Calculator
+[2026-12-21T07:04:09.115Z] [INFO] Marital Status selected: Married
+[2026-12-21T07:04:19.160Z] [ERROR] Test failed: undefined
+Error: Exception occurred in Marital Status: element ("//fieldset[@id="marital-status-toggle-group"]//label[normalize-space(text())="Married"]") still not displayed after 10000ms
+    at ExceptionUtility.handleException (D:\IntelliJProjects\ETQAInterviewAutomation\test\utils\exceptionUtility.utils.ts:17:15)
+    at RetirementCalculator.selectMaritalStatus (D:\IntelliJProjects\ETQAInterviewAutomation\test\pageobjects\retirementCalc.page.ts:269:30)
+    at async UserContext.<anonymous> (D:\IntelliJProjects\ETQAInterviewAutomation\test\specs\retirementCalcTest.e2e.ts:222:13)
+    at async UserContext.executeAsync (D:\IntelliJProjects\ETQAInterviewAutomation\node_modules\@wdio\utils\build\index.js:1567:20)
+    at async UserContext.testFrameworkFnWrapper (D:\IntelliJProjects\ETQAInterviewAutomation\node_modules\@wdio\utils\build\index.js:1733:14)
+[2026-12-21T07:21:41.987Z] [INFO] Navigating to Retirement Calculator
+[2026-12-21T07:21:50.685Z] [INFO] Rejecting Optional Cookies
+[2026-12-21T07:21:52.952Z] [INFO] Default Values Modal opened.
+[2026-12-21T07:21:53.602Z] [PASS] Default calculator values modal opened successfully
+[2026-12-21T07:21:53.603Z] [PASS] Test passed: should open the default calculator values modal
+[2026-12-21T07:21:53.679Z] [INFO] Navigating to Retirement Calculator
+[2026-12-21T07:21:58.481Z] [INFO] Default Values Modal opened.
+[2026-12-21T07:22:02.612Z] [PASS] Default values modal closed successfully using Cancel
+[2026-12-21T07:22:02.613Z] [PASS] Test passed: should close the modal when Cancel is clicked
+[2026-12-21T07:22:02.628Z] [INFO] Navigating to Retirement Calculator
+[2026-12-21T07:22:06.366Z] [INFO] Default Values Modal opened.
+[2026-12-21T07:22:08.295Z] [INFO] Selecting Inflation adjustment as: Yes
+[2026-12-21T07:22:10.257Z] [PASS] Default values saved successfully
+[2026-12-21T07:22:10.335Z] [PASS] Updated default calculator values saved successfully
+[2026-12-21T07:22:10.337Z] [ERROR] Test failed: Fill the default values with including inflation adjustment
+[object Object]
+[2026-12-21T07:22:25.906Z] [INFO] Navigating to Retirement Calculator
+[2026-12-21T07:22:34.284Z] [INFO] Rejecting Optional Cookies
+[2026-12-21T07:22:35.051Z] [INFO] Verifying 
+[2026-12-21T07:22:35.163Z] [PASS] Retirement Calculator Heading verified successfully
+[2026-12-21T07:22:35.165Z] [PASS] Test passed: should navigate to URL & verify heading
+[2026-12-21T07:22:35.189Z] [INFO] Navigating to Retirement Calculator
+[2026-12-21T07:22:46.828Z] [INFO] Marital Status selected: Single
+[2026-12-21T07:22:48.508Z] [PASS] Test passed: Verify retirement calculator submission with Social Security benefits
+[2026-12-21T07:22:48.558Z] [INFO] Navigating to Retirement Calculator
+[2026-12-21T07:22:57.812Z] [INFO] Marital Status selected: Single
+[2026-12-21T07:22:59.947Z] [PASS] Test passed: Verify retirement calculator submission only filling required details.
+[2026-12-21T07:23:00.060Z] [INFO] Navigating to Retirement Calculator
+[2026-12-21T07:23:12.183Z] [PASS] Test passed: Verify retirement calculator submission leaving required details empty.
+[2026-12-21T07:23:12.447Z] [INFO] Navigating to Retirement Calculator
+[2026-12-21T07:23:21.562Z] [INFO] Selecting Inflation adjustment as: No
+[2026-12-21T07:23:23.402Z] [PASS] Default values saved successfully
+[2026-12-21T07:23:24.731Z] [PASS] Test passed: Fill the default values with non including inflation adjustment
+[2026-12-21T07:23:24.762Z] [INFO] Navigating to Retirement Calculator
+[2026-12-21T07:23:31.436Z] [PASS] Test passed: should hide additional Social Security fields when No is selected
+[2026-12-21T07:23:31.463Z] [INFO] Navigating to Retirement Calculator
+[2026-12-21T07:23:37.197Z] [PASS] Social Security fields toggle correctly
+[2026-12-21T07:23:37.203Z] [ERROR] Test failed: should dynamically hide and display fields when toggle is changed
+[object Object]
+[2026-12-21T07:23:37.529Z] [INFO] Navigating to Retirement Calculator
+[2026-12-21T07:23:44.312Z] [INFO] Marital Status selected: Married
+[2026-12-21T07:23:54.310Z] [ERROR] Test failed: Verify field values with boundary values in Retirement Calculator
+Error: Exception occurred in Marital Status: element ("//fieldset[@id="marital-status-toggle-group"]//label[normalize-space(text())="Married"]") still not displayed after 10000ms
+    at ExceptionUtility.handleException (D:\IntelliJProjects\ETQAInterviewAutomation\test\utils\exceptionUtility.utils.ts:17:15)
+    at RetirementCalculator.selectMaritalStatus (D:\IntelliJProjects\ETQAInterviewAutomation\test\pageobjects\retirementCalc.page.ts:269:30)
+    at async UserContext.<anonymous> (D:\IntelliJProjects\ETQAInterviewAutomation\test\specs\retirementCalcTest.e2e.ts:222:13)
+    at async UserContext.executeAsync (D:\IntelliJProjects\ETQAInterviewAutomation\node_modules\@wdio\utils\build\index.js:1567:20)
+    at async UserContext.testFrameworkFnWrapper (D:\IntelliJProjects\ETQAInterviewAutomation\node_modules\@wdio\utils\build\index.js:1733:14)
+[2026-12-21T07:41:19.764Z] [INFO] Navigating to Retirement Calculator
+[2026-12-21T07:41:28.271Z] [INFO] Rejecting Optional Cookies
+[2026-12-21T07:41:30.115Z] [INFO] Default Values Modal opened.
+[2026-12-21T07:41:30.660Z] [PASS] Default calculator values modal opened successfully
+[2026-12-21T07:41:30.661Z] [PASS] Test passed: should open the default calculator values modal
+[2026-12-21T07:41:30.693Z] [INFO] Navigating to Retirement Calculator
+[2026-12-21T07:41:40.556Z] [INFO] Default Values Modal opened.
+[2026-12-21T07:41:45.937Z] [PASS] Default values modal closed successfully using Cancel
+[2026-12-21T07:41:45.944Z] [PASS] Test passed: should close the modal when Cancel is clicked
+[2026-12-21T07:41:46.037Z] [INFO] Navigating to Retirement Calculator
+[2026-12-21T07:41:50.492Z] [INFO] Default Values Modal opened.
+[2026-12-21T07:41:51.949Z] [INFO] Selecting Inflation adjustment as: Yes
+[2026-12-21T07:41:54.581Z] [PASS] Default values saved successfully
+[2026-12-21T07:41:54.710Z] [PASS] Updated default calculator values saved successfully
+[2026-12-21T07:41:54.713Z] [ERROR] Test failed: Fill the default values with including inflation adjustment
+[object Object]
+[2026-12-21T07:42:09.658Z] [INFO] Navigating to Retirement Calculator
+[2026-12-21T07:42:17.793Z] [INFO] Rejecting Optional Cookies
+[2026-12-21T07:42:19.612Z] [INFO] Verifying Retirement Calculator page heading
+[2026-12-21T07:42:19.870Z] [PASS] Retirement Calculator Heading verified successfully
+[2026-12-21T07:42:19.872Z] [PASS] Test passed: should navigate to URL & verify heading
+[2026-12-21T07:42:19.928Z] [INFO] Navigating to Retirement Calculator
+[2026-12-21T07:42:27.992Z] [INFO] Marital Status selected: Single
+[2026-12-21T07:42:31.102Z] [PASS] Test passed: Verify retirement calculator submission with Social Security benefits
+[2026-12-21T07:42:31.127Z] [INFO] Navigating to Retirement Calculator
+[2026-12-21T07:42:39.710Z] [INFO] Marital Status selected: Single
+[2026-12-21T07:42:41.151Z] [PASS] Test passed: Verify retirement calculator submission only filling required details.
+[2026-12-21T07:42:41.163Z] [INFO] Navigating to Retirement Calculator
+[2026-12-21T07:42:48.559Z] [PASS] Test passed: Verify retirement calculator submission leaving required details empty.
+[2026-12-21T07:42:48.578Z] [INFO] Navigating to Retirement Calculator
+[2026-12-21T07:43:02.259Z] [INFO] Selecting Inflation adjustment as: No
+[2026-12-21T07:43:04.764Z] [PASS] Default values saved successfully
+[2026-12-21T07:43:06.232Z] [PASS] Test passed: Fill the default values with non including inflation adjustment
+[2026-12-21T07:43:06.351Z] [INFO] Navigating to Retirement Calculator
+[2026-12-21T07:43:22.759Z] [PASS] Test passed: should hide additional Social Security fields when No is selected
+[2026-12-21T07:43:22.785Z] [INFO] Navigating to Retirement Calculator
+[2026-12-21T07:43:32.807Z] [PASS] Social Security fields toggle correctly
+[2026-12-21T07:43:32.820Z] [ERROR] Test failed: should dynamically hide and display fields when toggle is changed
+[object Object]
+[2026-12-21T07:43:33.401Z] [INFO] Navigating to Retirement Calculator
+[2026-12-21T07:43:40.677Z] [INFO] Marital Status selected: Married
+[2026-12-21T07:43:50.747Z] [ERROR] Test failed: Verify field values with boundary values in Retirement Calculator
+Error: Exception occurred in Marital Status: element ("//fieldset[@id="marital-status-toggle-group"]//label[normalize-space(text())="Married"]") still not displayed after 10000ms
+    at ExceptionUtility.handleException (D:\IntelliJProjects\ETQAInterviewAutomation\test\utils\exceptionUtility.utils.ts:17:15)
+    at RetirementCalculator.selectMaritalStatus (D:\IntelliJProjects\ETQAInterviewAutomation\test\pageobjects\retirementCalc.page.ts:270:30)
+    at async UserContext.<anonymous> (D:\IntelliJProjects\ETQAInterviewAutomation\test\specs\retirementCalcTest.e2e.ts:222:13)
+    at async UserContext.executeAsync (D:\IntelliJProjects\ETQAInterviewAutomation\node_modules\@wdio\utils\build\index.js:1567:20)
+    at async UserContext.testFrameworkFnWrapper (D:\IntelliJProjects\ETQAInterviewAutomation\node_modules\@wdio\utils\build\index.js:1733:14)

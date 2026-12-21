@@ -4,6 +4,7 @@ import ElementUtility from '../utils/elementUtility.utils.js';
 import ExceptionUtility from '../utils/exceptionUtility.utils.ts';
 import Logger from '../utils/logger.ts';
 import CaptureScreenshot from '../utils/screenshotUtility.ts';
+import TIMEOUTS from '../constants/timeouts.ts';
 
 class RetirementCalculator extends Page{
 
@@ -132,7 +133,7 @@ class RetirementCalculator extends Page{
     public async rejectCookies(): Promise<void>{
         try{
             await this.rejectCookiesBtn.waitForDisplayed({
-                timeout:5000
+                timeout: TIMEOUTS.ELEMENT_WAIT
             });
             await this.rejectCookiesBtn.click();
             console.log('Optional cookies rejected successfully');
