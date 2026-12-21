@@ -1,0 +1,10 @@
+.........Console Logs.........
+
+[2026-12-21T08:42:06.928Z] [INFO] Navigating to Retirement Calculator
+[2026-12-21T08:42:17.214Z] [INFO] Rejecting Optional Cookies
+Optional cookies rejected successfully
+[2026-12-21T08:42:18.290Z] [INFO] Verifying Retirement Calculator page heading
+Heading of page: [object Promise]
+[2026-12-21T08:42:18.531Z] [PASS] Retirement Calculator Heading verified successfully
+[2026-12-21T08:42:18.532Z] [PASS] Test passed: should navigate to URL & verify heading
+.

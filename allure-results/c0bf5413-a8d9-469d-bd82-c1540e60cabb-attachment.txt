@@ -10,7 +10,7 @@ afterTest test object: {
   parentSuiteId: [32m'suite1'[39m,
   filename: [32m'D:\\IntelliJProjects\\ETQAInterviewAutomation\\node_modules\\@wdio\\utils\\build\\index.js'[39m,
   start: [33m1797836526367[39m,
-  file: [32m'D:\\IntelliJProjects\\ETQAInterviewAutomation\\test\\specs\\defaultValueTest.e2e.ts'[39m,
+  file: [32m'D:\\IntelliJProjects\\ETQAInterviewAutomation\\test\\specs\\defaultValueCalculatorTest.e2e.ts'[39m,
   failedExpectations: [],
   passedExpectations: [
     {

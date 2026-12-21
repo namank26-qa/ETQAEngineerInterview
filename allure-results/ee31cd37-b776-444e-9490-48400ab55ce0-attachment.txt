@@ -6,7 +6,7 @@
 Error: Exception occurred in Cookie popup was not displayed or could not be found.: element ("#onetrust-reject-all-handler") still not displayed after 5000ms
     at ExceptionUtility.handleException (D:\IntelliJProjects\ETQAInterviewAutomation\test\utils\exceptionUtility.utils.ts:17:15)
     at RetirementCalculator.rejectCookies (D:\IntelliJProjects\ETQAInterviewAutomation\test\pageobjects\retirementCalc.page.ts:138:30)
-    at async UserContext.<anonymous> (D:\IntelliJProjects\ETQAInterviewAutomation\test\specs\defaultValueTest.e2e.ts:55:9)
+    at async UserContext.<anonymous> (D:\IntelliJProjects\ETQAInterviewAutomation\test\specs\defaultValueCalculatorTest.e2e.ts:55:9)
     at async UserContext.executeAsync (D:\IntelliJProjects\ETQAInterviewAutomation\node_modules\@wdio\utils\build\index.js:1567:20)
     at async UserContext.testFrameworkFnWrapper (D:\IntelliJProjects\ETQAInterviewAutomation\node_modules\@wdio\utils\build\index.js:1733:14)
 Screenshot saved: D:\IntelliJProjects\ETQAInterviewAutomation\screenshots\FAILED_undefined_2026-12-20T19-28-26-531Z.png

@@ -25,8 +25,9 @@
   },
   "scripts": {
     "wdio": "wdio run ./wdio.conf.ts",
-    "test:retirementCalc": "wdio run ./wdio.conf.ts --spec ./test/specs/retirementCalcTest.e2e.ts",
-    "test:defaults": "wdio run ./wdio.conf.ts --spec ./test/specs/defaultValueTest.e2e.ts",
+    "test:retirementCalcPositive": "wdio run ./wdio.conf.ts --spec ./test/specs/retirementCalcPositiveTest.e2e.ts",
+    "test:retirementCalcNegative": "wdio run ./wdio.conf.ts --spec ./test/specs/retirementCalcNegativeTest.e2e.ts",
+    "test:defaults": "wdio run ./wdio.conf.ts --spec ./test/specs/defaultValueCalculatorTest.e2e.ts",
     "report:generate": "allure generate ./allure-results",
     "report:open": "allure open ./allure-report"
   }
