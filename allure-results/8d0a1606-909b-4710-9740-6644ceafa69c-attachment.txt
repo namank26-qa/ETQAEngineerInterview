@@ -1,0 +1,12 @@
+.........Console Logs.........
+
+[2026-12-23T07:57:24.538Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T07:57:27.998Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T07:57:28.614Z] [INFO] Default Values Modal opened.
+[2026-12-23T07:57:30.902Z] [INFO] Selecting Inflation adjustment as: Yes
+[2026-12-23T07:57:33.211Z] [PASS] Default values saved successfully
+[2026-12-23T07:57:33.265Z] [PASS] Updated default calculator values saved successfully
+[2026-12-23T07:57:33.267Z] [ERROR] Test failed: Fill the default values with including inflation adjustment
+[object Object]
+Screenshot saved: D:\IntelliJProjects\ETQAInterviewAutomation\screenshots\FAILED_Fill_the_default_values_with_including_inflation_adjustment_2026-12-23T07-57-33-268Z.png
+F

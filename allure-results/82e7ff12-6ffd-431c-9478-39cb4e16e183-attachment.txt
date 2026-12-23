@@ -1,0 +1,7 @@
+.........Console Logs.........
+
+[2026-12-23T07:04:26.250Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T07:04:29.720Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T07:04:30.277Z] [INFO] Passing decimal values for income fields.
+[2026-12-23T07:04:34.014Z] [PASS] Test passed: Keeping the current age == retirement age.
+.

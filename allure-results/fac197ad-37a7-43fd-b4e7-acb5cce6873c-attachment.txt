@@ -1,0 +1,7 @@
+.........Console Logs.........
+
+[2026-12-23T07:59:16.798Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T07:59:20.298Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T07:59:24.177Z] [INFO] Marital Status selected: Single
+[2026-12-23T07:59:25.345Z] [PASS] Test passed: Verify retirement calculator submission only filling required details.
+.

@@ -1,0 +1,9 @@
+.........Console Logs.........
+
+[2026-12-23T07:04:41.832Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T07:04:51.441Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T07:04:51.453Z] [INFO] Rejecting Optional Cookies
+[2026-12-23T07:04:52.364Z] [INFO] Verifying Retirement Calculator page heading
+[2026-12-23T07:04:52.615Z] [PASS] Retirement Calculator Heading verified successfully
+[2026-12-23T07:04:52.617Z] [PASS] Test passed: should navigate to URL & verify heading
+.

@@ -1,8 +1,0 @@
-.........Console Logs.........
-
-[2026-12-21T07:42:41.163Z] [INFO] Navigating to Retirement Calculator
-Spouse Income entered: $50,000
-Social Security Override Amount entered: $4,500
-Alert: [object Promise]
-[2026-12-21T07:42:48.559Z] [PASS] Test passed: Verify retirement calculator submission leaving required details empty.
-.

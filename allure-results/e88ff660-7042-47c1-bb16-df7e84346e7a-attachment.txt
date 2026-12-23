@@ -1,0 +1,14 @@
+.........Console Logs.........
+
+[2026-12-23T10:00:19.473Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T10:00:22.766Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T10:00:26.048Z] [INFO] Marital Status selected: Single
+[2026-12-23T10:00:26.903Z] [INFO] Verifying Results page header
+[2026-12-23T10:00:27.713Z] [INFO] Verifying whether Results page banner & its message is displayed or not.
+[2026-12-23T10:00:27.933Z] [INFO] Check whether result fields are containing values or not 
+[2026-12-23T10:00:27.938Z] [INFO] Verifying the Current Savings in Retirement Calculator with What you have saved in Results page 
+[2026-12-23T10:00:27.939Z] [PASS] Current Savings in Retirement Calculator with What you have saved in Results page is verified
+[2026-12-23T10:00:27.940Z] [ERROR] Test failed: Verify retirement calculator submission only filling required details.
+[object Object]
+Screenshot saved: D:\IntelliJProjects\ETQAInterviewAutomation\screenshots\FAILED_Verify_retirement_calculator_submission_only_filling_required_details__2026-12-23T10-00-27-940Z.png
+F

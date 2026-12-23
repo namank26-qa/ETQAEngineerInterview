@@ -1,0 +1,9 @@
+.........Console Logs.........
+
+[2026-12-23T07:04:52.678Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T07:04:56.377Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+Screenshot saved: D:\IntelliJProjects\ETQAInterviewAutomation\screenshots\Social_Security_Fields_Displayed_2026-12-23T07-05-00-872Z.png
+[2026-12-23T07:05:01.130Z] [INFO] Marital Status selected: Single
+Results Heading text: Results
+[2026-12-23T07:05:02.962Z] [PASS] Test passed: Verify retirement calculator submission with Social Security benefits
+.

@@ -398,3 +398,712 @@ Error: Exception occurred in Marital Status: element ("//fieldset[@id="marital-s
 [2026-12-21T11:35:55.988Z] [INFO] Navigating to Retirement Calculator
 [2026-12-21T11:35:59.714Z] [INFO] Passing decimal values for income fields.
 [2026-12-21T11:36:02.387Z] [PASS] Test passed: Keeping the current age == retirement age.
+[2026-12-23T07:03:19.633Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T07:03:29.397Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T07:03:29.403Z] [INFO] Rejecting Optional Cookies
+[2026-12-23T07:03:31.048Z] [INFO] Default Values Modal opened.
+[2026-12-23T07:03:31.724Z] [PASS] Default calculator values modal opened successfully
+[2026-12-23T07:03:31.725Z] [PASS] Test passed: should open the default calculator values modal
+[2026-12-23T07:03:31.774Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T07:03:36.574Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T07:03:37.320Z] [INFO] Default Values Modal opened.
+[2026-12-23T07:03:41.426Z] [PASS] Default values modal closed successfully using Cancel
+[2026-12-23T07:03:41.427Z] [PASS] Test passed: should close the modal when Cancel is clicked
+[2026-12-23T07:03:41.444Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T07:03:44.773Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T07:03:45.082Z] [INFO] Default Values Modal opened.
+[2026-12-23T07:03:46.727Z] [INFO] Selecting Inflation adjustment as: Yes
+[2026-12-23T07:03:48.404Z] [PASS] Default values saved successfully
+[2026-12-23T07:03:48.462Z] [PASS] Updated default calculator values saved successfully
+[2026-12-23T07:03:48.464Z] [ERROR] Test failed: Fill the default values with including inflation adjustment
+[object Object]
+[2026-12-23T07:03:59.715Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T07:04:07.020Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T07:04:07.021Z] [INFO] Rejecting Optional Cookies
+[2026-12-23T07:04:10.367Z] [INFO] Verifying the error alert generated after leaving required fields empty.
+[2026-12-23T07:04:10.457Z] [PASS] Required fields empty error alert verified.
+[2026-12-23T07:04:10.459Z] [PASS] Test passed: Verify retirement calculator submission leaving required details empty.
+[2026-12-23T07:04:10.486Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T07:04:13.951Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T07:04:13.952Z] [INFO] Passing current age > retirement age.
+[2026-12-23T07:04:16.598Z] [INFO] Passing the 0 for fields like income, saving balance, rate
+[2026-12-23T07:04:19.637Z] [INFO] Verifying the error alert for Invalid age input.
+[2026-12-23T07:04:19.805Z] [PASS] Error alert for invalid age input verified
+[2026-12-23T07:04:19.863Z] [PASS] Test passed: Verify field values with boundary values in Retirement Calculator
+[2026-12-23T07:04:19.877Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T07:04:23.587Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T07:04:23.587Z] [INFO] Passing current age > retirement age.
+[2026-12-23T07:04:26.113Z] [INFO] Verifying the error alert for Invalid age input.
+[2026-12-23T07:04:26.176Z] [PASS] Error alert for invalid age input verified
+[2026-12-23T07:04:26.238Z] [PASS] Test passed: Keeping the current age == retirement age.
+[2026-12-23T07:04:26.250Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T07:04:29.720Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T07:04:30.277Z] [INFO] Passing decimal values for income fields.
+[2026-12-23T07:04:34.014Z] [PASS] Test passed: Keeping the current age == retirement age.
+[2026-12-23T07:04:41.832Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T07:04:51.441Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T07:04:51.453Z] [INFO] Rejecting Optional Cookies
+[2026-12-23T07:04:52.364Z] [INFO] Verifying Retirement Calculator page heading
+[2026-12-23T07:04:52.615Z] [PASS] Retirement Calculator Heading verified successfully
+[2026-12-23T07:04:52.617Z] [PASS] Test passed: should navigate to URL & verify heading
+[2026-12-23T07:04:52.678Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T07:04:56.377Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T07:05:01.130Z] [INFO] Marital Status selected: Single
+[2026-12-23T07:05:02.962Z] [PASS] Test passed: Verify retirement calculator submission with Social Security benefits
+[2026-12-23T07:05:02.992Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T07:05:06.240Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T07:05:08.737Z] [INFO] Marital Status selected: Single
+[2026-12-23T07:05:09.759Z] [ERROR] Test failed: Verify retirement calculator submission only filling required details.
+[object Object]
+[2026-12-23T07:05:09.946Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T07:05:13.456Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T07:05:18.310Z] [INFO] Selecting Inflation adjustment as: No
+[2026-12-23T07:05:19.594Z] [PASS] Default values saved successfully
+[2026-12-23T07:05:20.668Z] [PASS] Test passed: Fill the default values with non including inflation adjustment
+[2026-12-23T07:05:20.682Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T07:05:23.830Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T07:05:24.342Z] [PASS] Test passed: should hide additional Social Security fields when No is selected
+[2026-12-23T07:05:24.365Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T07:05:28.939Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T07:05:31.603Z] [PASS] Social Security fields toggle correctly
+[2026-12-23T07:05:31.608Z] [ERROR] Test failed: should dynamically hide and display fields when toggle is changed
+[object Object]
+[2026-12-23T07:56:59.135Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T07:57:10.166Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T07:57:10.168Z] [INFO] Rejecting Optional Cookies
+[2026-12-23T07:57:10.390Z] [INFO] Cookie banner was not displayed.
+[2026-12-23T07:57:12.640Z] [INFO] Default Values Modal opened.
+[2026-12-23T07:57:14.158Z] [PASS] Default calculator values modal opened successfully
+[2026-12-23T07:57:14.159Z] [PASS] Test passed: should open the default calculator values modal
+[2026-12-23T07:57:14.192Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T07:57:19.664Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T07:57:20.094Z] [INFO] Default Values Modal opened.
+[2026-12-23T07:57:24.516Z] [PASS] Default values modal closed successfully using Cancel
+[2026-12-23T07:57:24.518Z] [PASS] Test passed: should close the modal when Cancel is clicked
+[2026-12-23T07:57:24.538Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T07:57:27.998Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T07:57:28.614Z] [INFO] Default Values Modal opened.
+[2026-12-23T07:57:30.902Z] [INFO] Selecting Inflation adjustment as: Yes
+[2026-12-23T07:57:33.211Z] [PASS] Default values saved successfully
+[2026-12-23T07:57:33.265Z] [PASS] Updated default calculator values saved successfully
+[2026-12-23T07:57:33.267Z] [ERROR] Test failed: Fill the default values with including inflation adjustment
+[object Object]
+[2026-12-23T07:57:42.734Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T07:57:52.779Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T07:57:52.779Z] [INFO] Rejecting Optional Cookies
+[2026-12-23T07:57:53.312Z] [INFO] Cookie banner rejected.
+[2026-12-23T07:57:55.060Z] [INFO] Verifying the error alert generated after leaving required fields empty.
+[2026-12-23T07:57:55.143Z] [PASS] Required fields empty error alert verified.
+[2026-12-23T07:57:55.144Z] [PASS] Test passed: Verify retirement calculator submission leaving required details empty.
+[2026-12-23T07:57:55.165Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T07:57:59.477Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T07:57:59.479Z] [INFO] Passing current age > retirement age.
+[2026-12-23T07:58:01.067Z] [INFO] Passing the 0 for fields like income, saving balance, rate
+[2026-12-23T07:58:03.415Z] [INFO] Verifying the error alert for Invalid age input.
+[2026-12-23T07:58:03.476Z] [PASS] Error alert for invalid age input verified
+[2026-12-23T07:58:03.535Z] [PASS] Test passed: Verify field values with boundary values in Retirement Calculator
+[2026-12-23T07:58:03.548Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T07:58:06.981Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T07:58:06.982Z] [INFO] Passing current age > retirement age.
+[2026-12-23T07:58:11.370Z] [INFO] Verifying the error alert for Invalid age input.
+[2026-12-23T07:58:11.467Z] [PASS] Error alert for invalid age input verified
+[2026-12-23T07:58:11.565Z] [PASS] Test passed: Keeping the current age == retirement age.
+[2026-12-23T07:58:11.577Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T07:58:15.624Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T07:58:16.393Z] [INFO] Passing decimal values for income fields.
+[2026-12-23T07:58:20.367Z] [PASS] Test passed: Keeping the current age == retirement age.
+[2026-12-23T07:58:29.342Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T07:59:05.855Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T07:59:05.856Z] [INFO] Rejecting Optional Cookies
+[2026-12-23T07:59:06.185Z] [INFO] Cookie banner rejected.
+[2026-12-23T07:59:06.186Z] [INFO] Verifying Retirement Calculator page heading
+[2026-12-23T07:59:06.320Z] [PASS] Retirement Calculator Heading verified successfully
+[2026-12-23T07:59:06.321Z] [PASS] Test passed: should navigate to URL & verify heading
+[2026-12-23T07:59:06.344Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T07:59:10.533Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T07:59:15.471Z] [INFO] Marital Status selected: Single
+[2026-12-23T07:59:16.781Z] [PASS] Test passed: Verify retirement calculator submission with Social Security benefits
+[2026-12-23T07:59:16.798Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T07:59:20.298Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T07:59:24.177Z] [INFO] Marital Status selected: Single
+[2026-12-23T07:59:25.345Z] [PASS] Test passed: Verify retirement calculator submission only filling required details.
+[2026-12-23T07:59:25.371Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T07:59:29.218Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T07:59:34.256Z] [INFO] Selecting Inflation adjustment as: No
+[2026-12-23T07:59:35.496Z] [PASS] Default values saved successfully
+[2026-12-23T07:59:36.500Z] [PASS] Test passed: Fill the default values with non including inflation adjustment
+[2026-12-23T07:59:36.521Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T07:59:40.683Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T07:59:41.315Z] [PASS] Test passed: should hide additional Social Security fields when No is selected
+[2026-12-23T07:59:41.372Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T07:59:45.232Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T07:59:46.577Z] [PASS] Social Security fields toggle correctly
+[2026-12-23T07:59:46.580Z] [ERROR] Test failed: should dynamically hide and display fields when toggle is changed
+[object Object]
+[2026-12-23T08:35:04.895Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T08:35:28.684Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T08:35:28.689Z] [INFO] Rejecting Optional Cookies
+[2026-12-23T08:35:29.115Z] [INFO] Cookie banner rejected.
+[2026-12-23T08:35:29.476Z] [INFO] Default Values Modal opened.
+[2026-12-23T08:35:29.814Z] [PASS] Default calculator values modal opened successfully
+[2026-12-23T08:35:29.816Z] [PASS] Test passed: should open the default calculator values modal
+[2026-12-23T08:35:29.854Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T08:35:37.929Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T08:35:38.898Z] [INFO] Default Values Modal opened.
+[2026-12-23T08:35:43.202Z] [PASS] Default values modal closed successfully using Cancel
+[2026-12-23T08:35:43.203Z] [PASS] Test passed: should close the modal when Cancel is clicked
+[2026-12-23T08:35:43.250Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T08:35:47.212Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T08:35:47.636Z] [INFO] Default Values Modal opened.
+[2026-12-23T08:35:49.367Z] [INFO] Selecting Inflation adjustment as: Yes
+[2026-12-23T08:35:51.971Z] [PASS] Default values saved successfully
+[2026-12-23T08:35:52.048Z] [PASS] Updated default calculator values saved successfully
+[2026-12-23T08:35:52.050Z] [ERROR] Test failed: Fill the default values with including inflation adjustment
+[object Object]
+[2026-12-23T08:36:03.401Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T08:36:25.657Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T08:36:25.658Z] [INFO] Rejecting Optional Cookies
+[2026-12-23T08:36:25.939Z] [INFO] Cookie banner rejected.
+[2026-12-23T08:36:27.864Z] [INFO] Verifying the error alert generated after leaving required fields empty.
+[2026-12-23T08:36:27.924Z] [PASS] Required fields empty error alert verified.
+[2026-12-23T08:36:27.926Z] [PASS] Test passed: Verify retirement calculator submission leaving required details empty.
+[2026-12-23T08:36:27.944Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T08:36:33.412Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T08:36:33.413Z] [INFO] Passing current age > retirement age.
+[2026-12-23T08:36:35.129Z] [INFO] Passing the 0 for fields like income, saving balance, rate
+[2026-12-23T08:36:38.138Z] [INFO] Verifying the error alert for Invalid age input.
+[2026-12-23T08:36:38.280Z] [PASS] Error alert for invalid age input verified
+[2026-12-23T08:36:38.342Z] [PASS] Test passed: Verify field values with boundary values in Retirement Calculator
+[2026-12-23T08:36:38.352Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T08:36:42.461Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T08:36:42.462Z] [INFO] Passing current age > retirement age.
+[2026-12-23T08:36:45.630Z] [INFO] Verifying the error alert for Invalid age input.
+[2026-12-23T08:36:45.689Z] [PASS] Error alert for invalid age input verified
+[2026-12-23T08:36:45.736Z] [PASS] Test passed: Keeping the current age == retirement age.
+[2026-12-23T08:36:45.744Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T08:36:50.563Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T08:36:51.674Z] [INFO] Passing decimal values for income fields.
+[2026-12-23T08:36:55.079Z] [PASS] Test passed: Keeping the current age == retirement age.
+[2026-12-23T08:37:03.492Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T08:37:17.141Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T08:37:17.148Z] [INFO] Rejecting Optional Cookies
+[2026-12-23T08:37:17.564Z] [INFO] Cookie banner rejected.
+[2026-12-23T08:37:17.565Z] [INFO] Verifying Retirement Calculator page heading
+[2026-12-23T08:37:17.665Z] [PASS] Retirement Calculator Heading verified successfully
+[2026-12-23T08:37:17.666Z] [PASS] Test passed: should navigate to URL & verify heading
+[2026-12-23T08:37:17.705Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T08:37:22.438Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T08:37:26.295Z] [INFO] Marital Status selected: Single
+[2026-12-23T08:37:27.601Z] [PASS] Test passed: Verify retirement calculator submission with Social Security benefits
+[2026-12-23T08:37:27.626Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T08:37:31.184Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T08:37:36.413Z] [INFO] Marital Status selected: Single
+[2026-12-23T08:37:37.776Z] [PASS] Test passed: Verify retirement calculator submission only filling required details.
+[2026-12-23T08:37:37.794Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T08:37:42.385Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T08:37:47.840Z] [INFO] Selecting Inflation adjustment as: No
+[2026-12-23T08:37:50.873Z] [PASS] Default values saved successfully
+[2026-12-23T08:37:52.054Z] [PASS] Test passed: Fill the default values with non including inflation adjustment
+[2026-12-23T08:37:52.076Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T08:37:56.162Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T08:37:56.810Z] [PASS] Test passed: should hide additional Social Security fields when No is selected
+[2026-12-23T08:37:56.836Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T08:38:00.857Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T08:38:02.370Z] [PASS] Social Security fields toggle correctly
+[2026-12-23T08:38:02.373Z] [ERROR] Test failed: should dynamically hide and display fields when toggle is changed
+[object Object]
+[2026-12-23T09:58:34.943Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T09:58:42.785Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T09:58:42.787Z] [INFO] Rejecting Optional Cookies
+[2026-12-23T09:58:43.319Z] [INFO] Cookie banner was not displayed.
+[2026-12-23T09:58:44.140Z] [INFO] Default Values Modal opened.
+[2026-12-23T09:58:44.849Z] [PASS] Default calculator values modal opened successfully
+[2026-12-23T09:58:44.850Z] [PASS] Test passed: should open the default calculator values modal
+[2026-12-23T09:58:44.923Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T09:58:48.396Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T09:58:49.002Z] [INFO] Default Values Modal opened.
+[2026-12-23T09:58:52.931Z] [PASS] Default values modal closed successfully using Cancel
+[2026-12-23T09:58:52.933Z] [PASS] Test passed: should close the modal when Cancel is clicked
+[2026-12-23T09:58:52.954Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T09:58:56.766Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T09:58:57.206Z] [INFO] Default Values Modal opened.
+[2026-12-23T09:58:58.457Z] [INFO] Selecting Inflation adjustment as: Yes
+[2026-12-23T09:59:00.661Z] [PASS] Default values saved successfully
+[2026-12-23T09:59:00.730Z] [PASS] Updated default calculator values saved successfully
+[2026-12-23T09:59:00.732Z] [ERROR] Test failed: Fill the default values with including inflation adjustment
+[object Object]
+[2026-12-23T09:59:11.081Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T09:59:19.327Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T09:59:19.328Z] [INFO] Rejecting Optional Cookies
+[2026-12-23T09:59:21.024Z] [INFO] Cookie banner rejected.
+[2026-12-23T09:59:23.339Z] [INFO] Verifying the error alert generated after leaving required fields empty.
+[2026-12-23T09:59:23.564Z] [PASS] Required fields empty error alert verified.
+[2026-12-23T09:59:23.565Z] [PASS] Test passed: Verify retirement calculator submission leaving required details empty.
+[2026-12-23T09:59:23.589Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T09:59:27.821Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T09:59:27.822Z] [INFO] Passing current age > retirement age.
+[2026-12-23T09:59:29.734Z] [INFO] Passing the 0 for fields like income, saving balance, rate
+[2026-12-23T09:59:32.327Z] [INFO] Verifying the error alert for Invalid age input.
+[2026-12-23T09:59:32.400Z] [PASS] Error alert for invalid age input verified
+[2026-12-23T09:59:32.477Z] [PASS] Test passed: Verify field values with boundary values in Retirement Calculator
+[2026-12-23T09:59:32.495Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T09:59:36.133Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T09:59:36.133Z] [INFO] Passing current age > retirement age.
+[2026-12-23T09:59:40.318Z] [INFO] Verifying the error alert for Invalid age input.
+[2026-12-23T09:59:40.437Z] [PASS] Error alert for invalid age input verified
+[2026-12-23T09:59:40.538Z] [PASS] Test passed: Keeping the current age == retirement age.
+[2026-12-23T09:59:40.549Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T09:59:44.078Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T09:59:45.492Z] [INFO] Passing decimal values for income fields.
+[2026-12-23T09:59:47.988Z] [PASS] Test passed: Keeping the current age == retirement age.
+[2026-12-23T09:59:56.713Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T10:00:04.607Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T10:00:04.621Z] [INFO] Rejecting Optional Cookies
+[2026-12-23T10:00:07.508Z] [INFO] Cookie banner rejected.
+[2026-12-23T10:00:07.509Z] [INFO] Verifying Retirement Calculator page heading
+[2026-12-23T10:00:07.624Z] [PASS] Retirement Calculator Heading verified successfully
+[2026-12-23T10:00:07.625Z] [PASS] Test passed: should navigate to URL & verify heading
+[2026-12-23T10:00:07.661Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T10:00:13.111Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T10:00:17.086Z] [INFO] Marital Status selected: Single
+[2026-12-23T10:00:18.396Z] [INFO] Verifying Results page header
+[2026-12-23T10:00:18.996Z] [INFO] Verifying whether Results page banner & its message is displayed or not.
+[2026-12-23T10:00:19.205Z] [INFO] Check whether result fields are containing values or not 
+[2026-12-23T10:00:19.209Z] [INFO] Verifying the Current Savings in Retirement Calculator with What you have saved in Results page 
+[2026-12-23T10:00:19.212Z] [PASS] Current Savings in Retirement Calculator with What you have saved in Results page is verified
+[2026-12-23T10:00:19.214Z] [ERROR] Test failed: Verify retirement calculator submission with Social Security benefits
+[object Object]
+[2026-12-23T10:00:19.473Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T10:00:22.766Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T10:00:26.048Z] [INFO] Marital Status selected: Single
+[2026-12-23T10:00:26.903Z] [INFO] Verifying Results page header
+[2026-12-23T10:00:27.713Z] [INFO] Verifying whether Results page banner & its message is displayed or not.
+[2026-12-23T10:00:27.933Z] [INFO] Check whether result fields are containing values or not 
+[2026-12-23T10:00:27.938Z] [INFO] Verifying the Current Savings in Retirement Calculator with What you have saved in Results page 
+[2026-12-23T10:00:27.939Z] [PASS] Current Savings in Retirement Calculator with What you have saved in Results page is verified
+[2026-12-23T10:00:27.940Z] [ERROR] Test failed: Verify retirement calculator submission only filling required details.
+[object Object]
+[2026-12-23T10:00:28.162Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T10:00:31.681Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T10:00:36.421Z] [INFO] Selecting Inflation adjustment as: No
+[2026-12-23T10:00:37.946Z] [PASS] Default values saved successfully
+[2026-12-23T10:00:38.317Z] [INFO] Verifying Results page header
+[2026-12-23T10:00:38.894Z] [INFO] Verifying whether Results page banner & its message is displayed or not.
+[2026-12-23T10:00:39.045Z] [INFO] Check whether result fields are containing values or not 
+[2026-12-23T10:00:39.047Z] [INFO] Verifying the Current Savings in Retirement Calculator with What you have saved in Results page 
+[2026-12-23T10:00:39.048Z] [PASS] Current Savings in Retirement Calculator with What you have saved in Results page is verified
+[2026-12-23T10:00:39.222Z] [ERROR] Test failed: Fill the default values with non including inflation adjustment
+[object Object]
+[2026-12-23T10:00:39.441Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T10:00:42.983Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T10:00:43.654Z] [PASS] Test passed: should hide additional Social Security fields when No is selected
+[2026-12-23T10:00:43.673Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T10:00:47.047Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T10:00:48.552Z] [PASS] Social Security fields toggle correctly
+[2026-12-23T10:00:48.553Z] [ERROR] Test failed: should dynamically hide and display fields when toggle is changed
+[object Object]
+[2026-12-23T11:35:30.196Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T11:35:37.329Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T11:35:37.330Z] [INFO] Rejecting Optional Cookies
+[2026-12-23T11:35:38.215Z] [INFO] Cookie banner rejected.
+[2026-12-23T11:35:38.675Z] [INFO] Default Values Modal opened.
+[2026-12-23T11:35:39.250Z] [PASS] Default calculator values modal opened successfully
+[2026-12-23T11:35:39.251Z] [PASS] Test passed: should open the default calculator values modal
+[2026-12-23T11:35:39.284Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T11:35:42.380Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T11:35:42.768Z] [INFO] Default Values Modal opened.
+[2026-12-23T11:35:46.722Z] [PASS] Default values modal closed successfully using Cancel
+[2026-12-23T11:35:46.723Z] [PASS] Test passed: should close the modal when Cancel is clicked
+[2026-12-23T11:35:46.737Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T11:35:50.137Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T11:35:50.516Z] [INFO] Default Values Modal opened.
+[2026-12-23T11:35:51.591Z] [INFO] Selecting Inflation adjustment as: Yes
+[2026-12-23T11:35:54.415Z] [PASS] Default values saved successfully
+[2026-12-23T11:35:54.751Z] [INFO] Default Values Modal opened.
+[2026-12-23T11:35:54.975Z] [PASS] Updated default calculator values persisted after reopening the modal.
+[2026-12-23T11:35:54.976Z] [PASS] Updated default calculator values saved successfully
+[2026-12-23T11:35:54.977Z] [ERROR] Test failed: Fill the default values with including inflation adjustment
+[object Object]
+[2026-12-23T11:46:18.192Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T11:46:26.117Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T11:46:26.119Z] [INFO] Rejecting Optional Cookies
+[2026-12-23T11:46:26.996Z] [INFO] Cookie banner rejected.
+[2026-12-23T11:46:27.585Z] [INFO] Default Values Modal opened.
+[2026-12-23T11:46:28.048Z] [PASS] Default calculator values modal opened successfully
+[2026-12-23T11:46:28.050Z] [PASS] Test passed: should open the default calculator values modal
+[2026-12-23T11:46:28.086Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T11:46:31.715Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T11:46:32.422Z] [INFO] Default Values Modal opened.
+[2026-12-23T11:46:36.657Z] [PASS] Default values modal closed successfully using Cancel
+[2026-12-23T11:46:36.661Z] [PASS] Test passed: should close the modal when Cancel is clicked
+[2026-12-23T11:46:36.714Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T11:46:40.085Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T11:46:40.445Z] [INFO] Default Values Modal opened.
+[2026-12-23T11:46:41.783Z] [INFO] Selecting Inflation adjustment as: Yes
+[2026-12-23T11:46:43.731Z] [INFO] Default values saved, Pre-Retirement calculator screen should be appeared.
+[2026-12-23T11:46:43.929Z] [PASS] Default values saved successfully
+[2026-12-23T11:46:44.003Z] [PASS] Pre-retirement calculator appeared again after Default values calculator modal closed.
+[2026-12-23T11:46:44.230Z] [INFO] Default Values Modal opened.
+[2026-12-23T11:46:44.427Z] [PASS] Updated default calculator values persisted after reopening the modal.
+[2026-12-23T11:46:44.428Z] [PASS] Updated default calculator values saved successfully
+[2026-12-23T11:46:44.429Z] [ERROR] Test failed: Fill the default values with including inflation adjustment
+[object Object]
+[2026-12-23T11:47:23.117Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T11:47:33.468Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T11:47:33.470Z] [INFO] Rejecting Optional Cookies
+[2026-12-23T11:47:34.643Z] [INFO] Cookie banner rejected.
+[2026-12-23T11:47:35.044Z] [INFO] Default Values Modal opened.
+[2026-12-23T11:47:35.425Z] [PASS] Default calculator values modal opened successfully
+[2026-12-23T11:47:35.427Z] [PASS] Test passed: should open the default calculator values modal
+[2026-12-23T11:47:35.468Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T11:47:39.287Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T11:47:39.970Z] [INFO] Default Values Modal opened.
+[2026-12-23T11:47:43.773Z] [PASS] Default values modal closed successfully using Cancel
+[2026-12-23T11:47:43.774Z] [PASS] Test passed: should close the modal when Cancel is clicked
+[2026-12-23T11:47:43.791Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T11:47:47.001Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T11:47:47.455Z] [INFO] Default Values Modal opened.
+[2026-12-23T11:47:48.661Z] [INFO] Selecting Inflation adjustment as: Yes
+[2026-12-23T11:47:51.158Z] [INFO] Default values saved, Pre-Retirement calculator screen should be appeared.
+[2026-12-23T11:47:51.386Z] [PASS] Default values saved successfully
+[2026-12-23T11:47:51.518Z] [PASS] Pre-retirement calculator appeared again after Default values calculator modal closed.
+[2026-12-23T11:47:51.820Z] [INFO] Default Values Modal opened.
+[2026-12-23T11:47:52.068Z] [PASS] Updated default calculator values persisted after reopening the modal.
+[2026-12-23T11:47:52.069Z] [PASS] Updated default calculator values saved successfully
+[2026-12-23T11:47:52.072Z] [ERROR] Test failed: Fill the default values with including inflation adjustment
+[object Object]
+[2026-12-23T11:51:30.694Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T11:51:37.315Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T11:51:37.315Z] [INFO] Rejecting Optional Cookies
+[2026-12-23T11:51:38.016Z] [INFO] Cookie banner rejected.
+[2026-12-23T11:51:38.413Z] [INFO] Default Values Modal opened.
+[2026-12-23T11:51:38.812Z] [PASS] Default calculator values modal opened successfully
+[2026-12-23T11:51:38.813Z] [PASS] Test passed: should open the default calculator values modal
+[2026-12-23T11:51:38.844Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T11:51:42.230Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T11:51:42.861Z] [INFO] Default Values Modal opened.
+[2026-12-23T11:51:46.928Z] [PASS] Default values modal closed successfully using Cancel
+[2026-12-23T11:51:46.929Z] [PASS] Test passed: should close the modal when Cancel is clicked
+[2026-12-23T11:51:46.945Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T11:51:50.133Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T11:51:50.460Z] [INFO] Default Values Modal opened.
+[2026-12-23T11:51:51.652Z] [INFO] Selecting Inflation adjustment as: Yes
+[2026-12-23T11:51:53.490Z] [INFO] Default values saved, Pre-Retirement calculator screen should be appeared.
+[2026-12-23T11:51:53.899Z] [PASS] Default values saved successfully
+[2026-12-23T11:51:53.973Z] [PASS] Pre-retirement calculator appeared again after Default values calculator modal closed.
+[2026-12-23T11:51:54.230Z] [INFO] Default Values Modal opened.
+[2026-12-23T11:51:54.577Z] [PASS] Updated default calculator values persisted after reopening the modal.
+[2026-12-23T11:51:54.577Z] [PASS] Updated default calculator values saved successfully
+[2026-12-23T11:51:54.578Z] [ERROR] Test failed: Fill the default values with including inflation adjustment
+[object Object]
+[2026-12-23T11:54:30.555Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T11:54:38.197Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T11:54:38.200Z] [INFO] Rejecting Optional Cookies
+[2026-12-23T11:54:39.206Z] [INFO] Cookie banner rejected.
+[2026-12-23T11:54:39.672Z] [INFO] Default Values Modal opened.
+[2026-12-23T11:54:40.686Z] [PASS] Default calculator values modal opened successfully
+[2026-12-23T11:54:40.688Z] [PASS] Test passed: should open the default calculator values modal
+[2026-12-23T11:54:40.792Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T11:54:44.461Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T11:54:46.290Z] [INFO] Default Values Modal opened.
+[2026-12-23T11:54:50.363Z] [PASS] Default values modal closed successfully using Cancel
+[2026-12-23T11:54:50.364Z] [PASS] Test passed: should close the modal when Cancel is clicked
+[2026-12-23T11:54:50.381Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T11:54:53.817Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T11:54:54.320Z] [INFO] Default Values Modal opened.
+[2026-12-23T11:54:55.902Z] [INFO] Selecting Inflation adjustment as: Yes
+[2026-12-23T11:54:57.299Z] [INFO] Default values saved, Pre-Retirement calculator screen should be appeared.
+[2026-12-23T11:54:57.488Z] [PASS] Default values saved successfully
+[2026-12-23T11:54:57.553Z] [PASS] Pre-retirement calculator appeared again after Default values calculator modal closed.
+[2026-12-23T11:54:57.865Z] [INFO] Default Values Modal opened.
+[2026-12-23T11:54:58.088Z] [PASS] Updated default calculator values persisted after reopening the modal.
+[2026-12-23T11:54:58.088Z] [PASS] Updated default calculator values saved successfully
+[2026-12-23T11:54:58.090Z] [ERROR] Test failed: Fill the default values with including inflation adjustment
+[object Object]
+[2026-12-23T12:01:02.341Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T12:01:10.617Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T12:01:10.620Z] [INFO] Rejecting Optional Cookies
+[2026-12-23T12:01:11.750Z] [INFO] Cookie banner rejected.
+[2026-12-23T12:01:12.824Z] [INFO] Default Values Modal opened.
+[2026-12-23T12:01:14.511Z] [PASS] Default calculator values modal opened successfully
+[2026-12-23T12:01:14.512Z] [PASS] Test passed: should open the default calculator values modal
+[2026-12-23T12:01:14.556Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T12:01:17.831Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T12:01:18.296Z] [INFO] Default Values Modal opened.
+[2026-12-23T12:01:22.626Z] [PASS] Default values modal closed successfully using Cancel
+[2026-12-23T12:01:22.628Z] [PASS] Test passed: should close the modal when Cancel is clicked
+[2026-12-23T12:01:22.707Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T12:01:26.081Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T12:01:26.760Z] [INFO] Default Values Modal opened.
+[2026-12-23T12:01:28.506Z] [INFO] Selecting Inflation adjustment as: Yes
+[2026-12-23T12:01:30.092Z] [INFO] Default values saved, Pre-Retirement calculator screen should be appeared.
+[2026-12-23T12:01:30.287Z] [PASS] Default values saved successfully
+[2026-12-23T12:01:30.349Z] [PASS] Pre-retirement calculator appeared again after Default values calculator modal closed.
+[2026-12-23T12:01:30.658Z] [INFO] Default Values Modal opened.
+[2026-12-23T12:01:30.992Z] [PASS] Updated default calculator values persisted after reopening the modal.
+[2026-12-23T12:01:30.993Z] [PASS] Updated default calculator values saved successfully
+[2026-12-23T12:01:30.994Z] [ERROR] Test failed: Fill the default values with including inflation adjustment
+[object Object]
+[2026-12-23T12:46:10.190Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T12:46:20.470Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T12:46:20.471Z] [INFO] Rejecting Optional Cookies
+[2026-12-23T12:46:21.395Z] [INFO] Optional cookies rejected successfully
+[2026-12-23T12:46:21.735Z] [INFO] Default Values Modal opened.
+[2026-12-23T12:46:22.087Z] [PASS] Default calculator values modal opened successfully
+[2026-12-23T12:46:22.088Z] [PASS] Test passed: should open the default calculator values modal
+[2026-12-23T12:46:22.122Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T12:46:27.107Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T12:46:27.737Z] [INFO] Default Values Modal opened.
+[2026-12-23T12:46:31.697Z] [PASS] Default values modal closed successfully using Cancel
+[2026-12-23T12:46:31.698Z] [PASS] Test passed: should close the modal when Cancel is clicked
+[2026-12-23T12:46:31.710Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T12:46:34.945Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T12:46:35.316Z] [INFO] Default Values Modal opened.
+[2026-12-23T12:46:36.703Z] [INFO] Selecting Inflation adjustment as: Yes
+[2026-12-23T12:46:38.102Z] [INFO] Default values saved, Pre-Retirement calculator screen should be appeared.
+[2026-12-23T12:46:38.268Z] [PASS] Default values saved successfully
+[2026-12-23T12:46:38.296Z] [PASS] Pre-retirement calculator appeared again after Default values calculator modal closed.
+[2026-12-23T12:46:38.592Z] [INFO] Default Values Modal opened.
+[2026-12-23T12:46:38.973Z] [PASS] Updated default calculator values persisted after reopening the modal.
+[2026-12-23T12:46:38.974Z] [PASS] Updated default calculator values saved successfully
+[2026-12-23T12:46:38.977Z] [ERROR] Test failed: Fill the default values with including inflation adjustment
+[object Object]
+[2026-12-23T13:01:28.730Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T13:01:40.336Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T13:01:40.749Z] [INFO] Optional cookies rejected successfully
+[2026-12-23T13:01:41.562Z] [INFO] Default Values Modal opened.
+[2026-12-23T13:01:41.924Z] [PASS] Default calculator values modal opened successfully
+[2026-12-23T13:01:41.926Z] [PASS] Test passed: should open the default calculator values modal
+[2026-12-23T13:01:41.969Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T13:01:46.263Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T13:01:46.293Z] [INFO] Cookie consent popup not displayed. Continuing.
+[2026-12-23T13:01:46.648Z] [INFO] Default Values Modal opened.
+[2026-12-23T13:01:50.742Z] [PASS] Default values modal closed successfully using Cancel
+[2026-12-23T13:01:50.743Z] [PASS] Test passed: should close the modal when Cancel is clicked
+[2026-12-23T13:01:50.765Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T13:02:24.469Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T13:02:24.518Z] [INFO] Cookie consent popup not displayed. Continuing.
+[2026-12-23T13:02:25.112Z] [INFO] Default Values Modal opened.
+[2026-12-23T13:02:26.431Z] [INFO] Selecting Inflation adjustment as: Yes
+[2026-12-23T13:02:28.741Z] [INFO] Default values saved, Pre-Retirement calculator screen should be appeared.
+[2026-12-23T13:02:29.270Z] [PASS] Default values saved successfully
+[2026-12-23T13:02:29.310Z] [PASS] Pre-retirement calculator appeared again after Default values calculator modal closed.
+[2026-12-23T13:02:29.913Z] [INFO] Default Values Modal opened.
+[2026-12-23T13:02:30.521Z] [PASS] Updated default calculator values persisted after reopening the modal.
+[2026-12-23T13:02:30.522Z] [PASS] Updated default calculator values saved successfully
+[2026-12-23T13:02:30.524Z] [ERROR] Test failed: Fill the default values with including inflation adjustment
+[object Object]
+[2026-12-23T13:02:38.162Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T13:02:48.133Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T13:02:48.792Z] [INFO] Optional cookies rejected successfully
+[2026-12-23T13:02:51.133Z] [INFO] Verifying Result page should not display.
+[2026-12-23T13:02:51.209Z] [PASS] Form not submitted and Result page is not displayed.
+[2026-12-23T13:02:51.211Z] [INFO] Verifying the error alert generated after leaving required fields empty.
+[2026-12-23T13:02:51.305Z] [PASS] Required fields empty error alert verified.
+[2026-12-23T13:02:51.307Z] [PASS] Test passed: Verify retirement calculator submission leaving required details empty.
+[2026-12-23T13:02:51.341Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T13:02:54.840Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T13:02:54.860Z] [INFO] Cookie consent popup not displayed. Continuing.
+[2026-12-23T13:02:54.861Z] [INFO] Passing current age > retirement age.
+[2026-12-23T13:02:55.929Z] [INFO] Passing the 0 for fields like income, saving balance, rate
+[2026-12-23T13:02:58.602Z] [INFO] Verifying Result page should not display.
+[2026-12-23T13:02:58.708Z] [PASS] Form not submitted and Result page is not displayed.
+[2026-12-23T13:02:58.709Z] [INFO] Verifying the error alert for Invalid age input.
+[2026-12-23T13:02:58.790Z] [PASS] Test passed: Verify field values with boundary values in Retirement Calculator
+[2026-12-23T13:02:58.814Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T13:03:02.425Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T13:03:02.458Z] [INFO] Cookie consent popup not displayed. Continuing.
+[2026-12-23T13:03:02.461Z] [INFO] Passing current age > retirement age.
+[2026-12-23T13:03:06.151Z] [INFO] Verifying Result page should not display.
+[2026-12-23T13:03:06.176Z] [PASS] Form not submitted and Result page is not displayed.
+[2026-12-23T13:03:06.177Z] [INFO] Verifying the error alert for Invalid age input.
+[2026-12-23T13:03:06.250Z] [PASS] Test passed: Keeping the current age == retirement age.
+[2026-12-23T13:03:06.276Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T13:03:09.989Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T13:03:10.020Z] [INFO] Cookie consent popup not displayed. Continuing.
+[2026-12-23T13:03:10.504Z] [INFO] Passing decimal values for income fields.
+[2026-12-23T13:03:11.291Z] [INFO] Passing Decimal values into Current Income text field
+[2026-12-23T13:03:11.343Z] [PASS] Actual current income should be removing the decimal seperator and values not matched.
+[2026-12-23T13:03:14.015Z] [INFO] Verifying Result page should not display.
+[2026-12-23T13:03:14.038Z] [PASS] Form not submitted and Result page is not displayed.
+[2026-12-23T13:03:14.044Z] [ERROR] Test failed: Keeping the current age == retirement age.
+[object Object]
+[2026-12-23T13:03:22.916Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T13:03:32.777Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T13:03:33.193Z] [INFO] Optional cookies rejected successfully
+[2026-12-23T13:03:33.198Z] [INFO] Verifying Retirement Calculator page heading
+[2026-12-23T13:03:33.745Z] [PASS] Retirement Calculator Heading verified successfully
+[2026-12-23T13:03:33.746Z] [PASS] Test passed: should navigate to URL & verify heading
+[2026-12-23T13:03:33.772Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T13:03:37.523Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T13:03:37.568Z] [INFO] Cookie consent popup not displayed. Continuing.
+[2026-12-23T13:03:37.570Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T13:03:40.935Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T13:03:45.560Z] [INFO] Marital Status selected: Single
+[2026-12-23T13:03:46.301Z] [INFO] Verifying Results page header
+[2026-12-23T13:03:46.905Z] [INFO] Verifying whether Results page banner & its message is displayed or not.
+[2026-12-23T13:03:47.054Z] [INFO] Check whether result fields are containing values or not 
+[2026-12-23T13:03:47.059Z] [INFO] Verifying the Current Savings in Retirement Calculator with What you have saved in Results page 
+[2026-12-23T13:03:47.062Z] [PASS] Current Savings in Retirement Calculator with What you have saved in Results page is verified
+[2026-12-23T13:03:47.063Z] [ERROR] Test failed: Verify retirement calculator submission with Social Security benefits
+[object Object]
+[2026-12-23T13:03:47.264Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T13:03:51.011Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T13:03:51.056Z] [INFO] Cookie consent popup not displayed. Continuing.
+[2026-12-23T13:03:56.011Z] [INFO] Marital Status selected: Single
+[2026-12-23T13:03:56.639Z] [INFO] Verifying Results page header
+[2026-12-23T13:03:57.257Z] [INFO] Verifying whether Results page banner & its message is displayed or not.
+[2026-12-23T13:03:57.475Z] [INFO] Check whether result fields are containing values or not 
+[2026-12-23T13:03:57.477Z] [INFO] Verifying the Current Savings in Retirement Calculator with What you have saved in Results page 
+[2026-12-23T13:03:57.479Z] [PASS] Current Savings in Retirement Calculator with What you have saved in Results page is verified
+[2026-12-23T13:03:57.480Z] [ERROR] Test failed: Verify retirement calculator submission only filling required details.
+[object Object]
+[2026-12-23T13:03:57.647Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T13:04:01.161Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T13:04:01.202Z] [INFO] Cookie consent popup not displayed. Continuing.
+[2026-12-23T13:04:08.070Z] [INFO] Selecting Inflation adjustment as: No
+[2026-12-23T13:04:10.290Z] [PASS] Default values saved successfully
+[2026-12-23T13:04:10.675Z] [INFO] Verifying Results page header
+[2026-12-23T13:04:11.274Z] [INFO] Verifying whether Results page banner & its message is displayed or not.
+[2026-12-23T13:04:11.476Z] [INFO] Check whether result fields are containing values or not 
+[2026-12-23T13:04:11.478Z] [INFO] Verifying the Current Savings in Retirement Calculator with What you have saved in Results page 
+[2026-12-23T13:04:11.480Z] [PASS] Current Savings in Retirement Calculator with What you have saved in Results page is verified
+[2026-12-23T13:04:11.725Z] [ERROR] Test failed: Fill the default values with non including inflation adjustment
+[object Object]
+[2026-12-23T13:04:11.950Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T13:04:15.652Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T13:04:15.689Z] [INFO] Cookie consent popup not displayed. Continuing.
+[2026-12-23T13:04:16.327Z] [PASS] Test passed: should hide additional Social Security fields when No is selected
+[2026-12-23T13:04:16.347Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T13:04:19.906Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T13:04:19.996Z] [INFO] Cookie consent popup not displayed. Continuing.
+[2026-12-23T13:04:19.998Z] [INFO] Select Yes
+[2026-12-23T13:04:20.412Z] [INFO] Select No
+[2026-12-23T13:04:20.726Z] [INFO] Toggle No to Yes
+[2026-12-23T13:04:21.174Z] [PASS] Social Security fields toggle correctly
+[2026-12-23T13:04:21.175Z] [ERROR] Test failed: should dynamically hide and display fields when toggle is changed
+[object Object]
+[2026-12-23T13:27:21.965Z] [INFO] Execution mode: Headless
+[2026-12-23T13:27:21.967Z] [INFO] Browser: chrome
+[2026-12-23T13:27:21.967Z] [INFO] Parallel instances: 2
+[2026-12-23T13:27:22.006Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T13:27:22.025Z] [INFO] Execution mode: Headless
+[2026-12-23T13:27:22.026Z] [INFO] Browser: chrome
+[2026-12-23T13:27:22.027Z] [INFO] Parallel instances: 2
+[2026-12-23T13:27:22.082Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T13:27:37.988Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T13:27:38.760Z] [INFO] Optional cookies rejected successfully
+[2026-12-23T13:27:39.727Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T13:27:40.726Z] [INFO] Default Values Modal opened.
+[2026-12-23T13:27:42.114Z] [PASS] Default calculator values modal opened successfully
+[2026-12-23T13:27:42.115Z] [PASS] Test passed: should open the default calculator values modal
+[2026-12-23T13:27:42.151Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T13:27:42.387Z] [INFO] Optional cookies rejected successfully
+[2026-12-23T13:27:45.255Z] [INFO] Verifying Result page should not display.
+[2026-12-23T13:27:45.357Z] [PASS] Form not submitted and Result page is not displayed.
+[2026-12-23T13:27:45.358Z] [INFO] Verifying the error alert generated after leaving required fields empty.
+[2026-12-23T13:27:45.542Z] [PASS] Required fields empty error alert verified.
+[2026-12-23T13:27:45.544Z] [PASS] Test passed: Verify retirement calculator submission leaving required details empty.
+[2026-12-23T13:27:45.566Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T13:27:49.311Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T13:27:49.356Z] [INFO] Cookie consent popup not displayed. Continuing.
+[2026-12-23T13:27:50.759Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T13:27:50.886Z] [INFO] Default Values Modal opened.
+[2026-12-23T13:27:51.001Z] [INFO] Cookie consent popup not displayed. Continuing.
+[2026-12-23T13:27:51.002Z] [INFO] Passing current age > retirement age.
+[2026-12-23T13:27:55.383Z] [INFO] Passing the 0 for fields like income, saving balance, rate
+[2026-12-23T13:27:59.032Z] [PASS] Default values modal closed successfully using Cancel
+[2026-12-23T13:27:59.036Z] [PASS] Test passed: should close the modal when Cancel is clicked
+[2026-12-23T13:27:59.115Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T13:28:02.872Z] [INFO] Verifying Result page should not display.
+[2026-12-23T13:28:02.946Z] [PASS] Form not submitted and Result page is not displayed.
+[2026-12-23T13:28:02.946Z] [INFO] Verifying the error alert for Invalid age input.
+[2026-12-23T13:28:03.066Z] [PASS] Test passed: Verify field values with boundary values in Retirement Calculator
+[2026-12-23T13:28:03.087Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T13:28:03.255Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T13:28:03.311Z] [INFO] Cookie consent popup not displayed. Continuing.
+[2026-12-23T13:28:03.870Z] [INFO] Default Values Modal opened.
+[2026-12-23T13:28:06.457Z] [INFO] Selecting Inflation adjustment as: Yes
+[2026-12-23T13:28:06.854Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T13:28:06.898Z] [INFO] Cookie consent popup not displayed. Continuing.
+[2026-12-23T13:28:06.901Z] [INFO] Passing current age > retirement age.
+[2026-12-23T13:28:09.709Z] [INFO] Default values saved, Pre-Retirement calculator screen should be appeared.
+[2026-12-23T13:28:10.086Z] [PASS] Default values saved successfully
+[2026-12-23T13:28:10.222Z] [PASS] Pre-retirement calculator appeared again after Default values calculator modal closed.
+[2026-12-23T13:28:11.152Z] [INFO] Default Values Modal opened.
+[2026-12-23T13:28:11.818Z] [PASS] Updated default calculator values persisted after reopening the modal.
+[2026-12-23T13:28:11.819Z] [PASS] Updated default calculator values saved successfully
+[2026-12-23T13:28:11.820Z] [ERROR] Test failed: Fill the default values with including inflation adjustment
+[object Object]
+[2026-12-23T13:28:13.747Z] [INFO] Verifying Result page should not display.
+[2026-12-23T13:28:13.806Z] [PASS] Form not submitted and Result page is not displayed.
+[2026-12-23T13:28:13.807Z] [INFO] Verifying the error alert for Invalid age input.
+[2026-12-23T13:28:13.893Z] [PASS] Test passed: Keeping the current age == retirement age.
+[2026-12-23T13:28:13.909Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T13:28:17.338Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T13:28:17.368Z] [INFO] Cookie consent popup not displayed. Continuing.
+[2026-12-23T13:28:18.314Z] [INFO] Passing decimal values for income fields.
+[2026-12-23T13:28:19.655Z] [INFO] Passing Decimal values into Current Income text field
+[2026-12-23T13:28:19.699Z] [PASS] Actual current income should be removing the decimal seperator and values not matched.
+[2026-12-23T13:28:22.127Z] [INFO] Verifying Result page should not display.
+[2026-12-23T13:28:22.210Z] [PASS] Form not submitted and Result page is not displayed.
+[2026-12-23T13:28:22.213Z] [ERROR] Test failed: Keeping the current age == retirement age.
+[object Object]
+[2026-12-23T13:28:28.501Z] [INFO] Execution mode: Headless
+[2026-12-23T13:28:28.502Z] [INFO] Browser: chrome
+[2026-12-23T13:28:28.503Z] [INFO] Parallel instances: 2
+[2026-12-23T13:28:28.534Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T13:28:41.252Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T13:28:41.622Z] [INFO] Optional cookies rejected successfully
+[2026-12-23T13:28:41.626Z] [INFO] Verifying Retirement Calculator page heading
+[2026-12-23T13:28:41.710Z] [PASS] Retirement Calculator Heading verified successfully
+[2026-12-23T13:28:41.712Z] [PASS] Test passed: should navigate to URL & verify heading
+[2026-12-23T13:28:41.728Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T13:28:45.634Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T13:28:45.688Z] [INFO] Cookie consent popup not displayed. Continuing.
+[2026-12-23T13:28:45.689Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T13:28:49.267Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T13:28:53.655Z] [INFO] Marital Status selected: Single
+[2026-12-23T13:28:54.371Z] [INFO] Verifying Results page header
+[2026-12-23T13:28:54.999Z] [INFO] Verifying whether Results page banner & its message is displayed or not.
+[2026-12-23T13:28:55.182Z] [INFO] Check whether result fields are containing values or not 
+[2026-12-23T13:28:55.187Z] [INFO] Verifying the Current Savings in Retirement Calculator with What you have saved in Results page 
+[2026-12-23T13:28:55.189Z] [PASS] Current Savings in Retirement Calculator with What you have saved in Results page is verified
+[2026-12-23T13:28:55.191Z] [ERROR] Test failed: Verify retirement calculator submission with Social Security benefits
+[object Object]
+[2026-12-23T13:28:55.415Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T13:28:59.085Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T13:28:59.120Z] [INFO] Cookie consent popup not displayed. Continuing.
+[2026-12-23T13:29:02.920Z] [INFO] Marital Status selected: Single
+[2026-12-23T13:29:04.545Z] [INFO] Verifying Results page header
+[2026-12-23T13:29:05.132Z] [INFO] Verifying whether Results page banner & its message is displayed or not.
+[2026-12-23T13:29:05.315Z] [INFO] Check whether result fields are containing values or not 
+[2026-12-23T13:29:05.317Z] [INFO] Verifying the Current Savings in Retirement Calculator with What you have saved in Results page 
+[2026-12-23T13:29:05.319Z] [PASS] Current Savings in Retirement Calculator with What you have saved in Results page is verified
+[2026-12-23T13:29:05.321Z] [ERROR] Test failed: Verify retirement calculator submission only filling required details.
+[object Object]
+[2026-12-23T13:29:05.545Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T13:29:09.215Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T13:29:09.259Z] [INFO] Cookie consent popup not displayed. Continuing.
+[2026-12-23T13:29:15.025Z] [INFO] Selecting Inflation adjustment as: No
+[2026-12-23T13:29:16.242Z] [PASS] Default values saved successfully
+[2026-12-23T13:29:16.553Z] [INFO] Verifying Results page header
+[2026-12-23T13:29:17.168Z] [INFO] Verifying whether Results page banner & its message is displayed or not.
+[2026-12-23T13:29:17.535Z] [INFO] Check whether result fields are containing values or not 
+[2026-12-23T13:29:17.539Z] [INFO] Verifying the Current Savings in Retirement Calculator with What you have saved in Results page 
+[2026-12-23T13:29:17.541Z] [PASS] Current Savings in Retirement Calculator with What you have saved in Results page is verified
+[2026-12-23T13:29:17.744Z] [ERROR] Test failed: Fill the default values with non including inflation adjustment
+[object Object]
+[2026-12-23T13:29:17.932Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T13:29:21.927Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T13:29:22.605Z] [INFO] Cookie consent popup not displayed. Continuing.
+[2026-12-23T13:29:24.095Z] [PASS] Test passed: should hide additional Social Security fields when No is selected
+[2026-12-23T13:29:24.144Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T13:29:27.672Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T13:29:27.712Z] [INFO] Cookie consent popup not displayed. Continuing.
+[2026-12-23T13:29:27.713Z] [INFO] Select Yes
+[2026-12-23T13:29:28.133Z] [INFO] Select No
+[2026-12-23T13:29:28.645Z] [INFO] Toggle No to Yes
+[2026-12-23T13:29:29.735Z] [PASS] Social Security fields toggle correctly
+[2026-12-23T13:29:29.735Z] [ERROR] Test failed: should dynamically hide and display fields when toggle is changed
+[object Object]

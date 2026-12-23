@@ -1,0 +1,7 @@
+.........Console Logs.........
+
+[2026-12-23T07:59:36.521Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T07:59:40.683Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+Screenshot saved: D:\IntelliJProjects\ETQAInterviewAutomation\screenshots\Social_Security_Fields_Hidden_2026-12-23T07-59-41-121Z.png
+[2026-12-23T07:59:41.315Z] [PASS] Test passed: should hide additional Social Security fields when No is selected
+.

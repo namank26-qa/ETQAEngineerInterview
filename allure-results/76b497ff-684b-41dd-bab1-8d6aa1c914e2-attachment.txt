@@ -1,0 +1,9 @@
+.........Console Logs.........
+
+[2026-12-23T10:00:43.673Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T10:00:47.047Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T10:00:48.552Z] [PASS] Social Security fields toggle correctly
+[2026-12-23T10:00:48.553Z] [ERROR] Test failed: should dynamically hide and display fields when toggle is changed
+[object Object]
+Screenshot saved: D:\IntelliJProjects\ETQAInterviewAutomation\screenshots\FAILED_should_dynamically_hide_and_display_fields_when_toggle_is_changed_2026-12-23T10-00-48-554Z.png
+F

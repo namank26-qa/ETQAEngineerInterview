@@ -1,0 +1,9 @@
+.........Console Logs.........
+
+[2026-12-23T08:37:37.794Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T08:37:42.385Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T08:37:47.840Z] [INFO] Selecting Inflation adjustment as: No
+[2026-12-23T08:37:50.873Z] [PASS] Default values saved successfully
+Screenshot saved: D:\IntelliJProjects\ETQAInterviewAutomation\screenshots\Retirement_Calculation_Results_2026-12-23T08-37-51-857Z.png
+[2026-12-23T08:37:52.054Z] [PASS] Test passed: Fill the default values with non including inflation adjustment
+.

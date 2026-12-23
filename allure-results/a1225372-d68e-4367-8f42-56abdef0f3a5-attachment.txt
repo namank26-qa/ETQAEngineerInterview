@@ -1,0 +1,12 @@
+.........Console Logs.........
+
+[2026-12-23T13:27:45.566Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T13:27:50.759Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T13:27:51.001Z] [INFO] Cookie consent popup not displayed. Continuing.
+[2026-12-23T13:27:51.002Z] [INFO] Passing current age > retirement age.
+[2026-12-23T13:27:55.383Z] [INFO] Passing the 0 for fields like income, saving balance, rate
+[2026-12-23T13:28:02.872Z] [INFO] Verifying Result page should not display.
+[2026-12-23T13:28:02.946Z] [PASS] Form not submitted and Result page is not displayed.
+[2026-12-23T13:28:02.946Z] [INFO] Verifying the error alert for Invalid age input.
+[2026-12-23T13:28:03.066Z] [PASS] Test passed: Verify field values with boundary values in Retirement Calculator
+.

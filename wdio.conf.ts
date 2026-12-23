@@ -1,6 +1,37 @@
 import ScreenshotUtility from './test/utils/screenshotUtility.js';
 import Logger from './test/utils/logger.js';
 import TIMEOUTS from './test/constants/timeouts.js';
+import ExceptionUtility from './test/utils/exceptionUtility.utils.ts';
+import 'dotenv/config';
+
+// Environment Configuration
+const isHeadless = process.env.HEADLESS === 'true';
+
+const maxInstances = Number(process.env.MAX_INSTANCES ?? 1);
+
+const windowWidth = Number(process.env.WINDOW_WIDTH ?? 1920);
+const windowHeight = Number(process.env.WINDOW_HEIGHT ?? 1080);
+
+const browserName = process.env.BROWSER ?? 'chrome';
+
+const baseUrl = process.env.BASE_URL ?? 'https://www.securian.com';
+
+const logLevel =
+    (process.env.LOG_LEVEL ?? 'info') as WebdriverIO.Config['logLevel'];
+
+const specFileRetries = Number(process.env.SPEC_FILE_RETRIES ?? 0);
+
+const waitforTimeout = Number(process.env.WAITFOR_TIMEOUT ?? 10000);
+
+const connectionRetryTimeout =
+    Number(process.env.CONNECTION_RETRY_TIMEOUT ?? 120000);
+
+const connectionRetryCount =
+    Number(process.env.CONNECTION_RETRY_COUNT ?? 3);
+
+const jasmineTimeout =
+    Number(process.env.JASMINE_TIMEOUT ?? 60000);
+
 export const config: WebdriverIO.Config = {
     //
     // ====================
@@ -48,14 +79,20 @@ export const config: WebdriverIO.Config = {
     // and 30 processes will get spawned. The property handles how many capabilities
     // from the same test should run tests.
     //
-    maxInstances: 1,
+    maxInstances: maxInstances,
     //
     // If you have trouble getting all important capabilities together, check out the
     // Sauce Labs platform configurator - a great tool to configure your capabilities:
     // https://saucelabs.com/platform/platform-configurator
     //
     capabilities: [{
-        browserName: 'chrome'
+        browserName: browserName,
+        'goog:chromeOptions': {
+            args: [
+                ...(isHeadless ? ['--headless=new'] : []),
+                `--window-size=${windowWidth},${windowHeight}`
+            ]
+        }
     }],
 
     //
@@ -65,7 +102,7 @@ export const config: WebdriverIO.Config = {
     // Define all options that are relevant for the WebdriverIO instance here
     //
     // Level of logging verbosity: trace | debug | info | warn | error | silent
-    logLevel: 'info',
+    logLevel: logLevel,
     //
     // Set specific log levels per logger
     // loggers:
@@ -89,7 +126,7 @@ export const config: WebdriverIO.Config = {
     // with `/`, the base url gets prepended, not including the path portion of your baseUrl.
     // If your `url` parameter starts without a scheme or `/` (like `some/path`), the base url
     // gets prepended directly.
-     baseUrl: 'https://www.securian.com',
+     baseUrl: baseUrl,
     //
     // Default timeout for all waitFor* commands.
     waitforTimeout: TIMEOUTS.ELEMENT_WAIT,
@@ -99,7 +136,7 @@ export const config: WebdriverIO.Config = {
     connectionRetryTimeout: TIMEOUTS.CONNECTION_RETRY,
     //
     // Default request retries count
-    connectionRetryCount: 3,
+    connectionRetryCount: connectionRetryCount,
     //
     // Test runner services
     // Services take over a specific job you don't want to take care of. They enhance
@@ -160,7 +197,7 @@ export const config: WebdriverIO.Config = {
         // The Jasmine framework allows interception of each assertion in order to log the state of the application
         // or website depending on the result. For example, it is pretty handy to take a screenshot every time
         // an assertion fails.
-        expectationResultHandler: function(passed, assertion) {
+        expectationResultHandler: function(_passed, _assertion) {
             // do something
         }
     },
@@ -217,8 +254,13 @@ export const config: WebdriverIO.Config = {
      * @param {Array.<String>} specs        List of spec file paths that are to be run
      * @param {object}         browser      instance of created browser/device session
      */
-    // before: function (capabilities, specs) {
-    // },
+    before: async function () {
+        await browser.setWindowSize(windowWidth, windowHeight);
+
+        Logger.info(`Execution mode: ${isHeadless ? 'Headless' : 'Headed'}`);
+        Logger.info(`Browser: ${browserName}`);
+        Logger.info(`Parallel instances: ${maxInstances}`);
+    },
     /**
      * Runs before a WebdriverIO command gets executed.
      * @param {string} commandName hook command name
@@ -259,16 +301,21 @@ export const config: WebdriverIO.Config = {
      * @param {boolean} result.passed    true if test has passed, otherwise false
      * @param {object}  result.retries   information about spec related retries, e.g. `{ attempts: 0, limit: 0 }`
      */
-     afterTest: async function(test, context, { error, passed}) {
-        const testName = test.description || 'Unknown Test';
-        if (!passed) {
-            Logger.error(`Test failed: ${testName}`, error);
-            await ScreenshotUtility.captureScreenshot(
-                `FAILED_${testName}`
-            );
-        }
-        else{
-            Logger.pass(`Test passed: ${testName}`);
+     afterTest: async function(test, _context, { error, passed}) {
+       try{
+           const testName = test.description || 'Unknown Test';
+           if (!passed) {
+               Logger.error(`Test failed: ${testName}`, error);
+               await ScreenshotUtility.captureScreenshot(
+                   `FAILED_${testName}`
+               );
+           }
+           else{
+               Logger.pass(`Test passed: ${testName}`);
+           }
+       }
+        catch (error){
+           ExceptionUtility.handleException(error,'afterTest function');
         }
      },
 

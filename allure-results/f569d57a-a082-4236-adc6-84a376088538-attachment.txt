@@ -1,0 +1,18 @@
+.........Console Logs.........
+
+[2026-12-23T13:28:41.728Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T13:28:45.634Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T13:28:45.688Z] [INFO] Cookie consent popup not displayed. Continuing.
+[2026-12-23T13:28:45.689Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T13:28:49.267Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+Screenshot saved: D:\IntelliJProjects\ETQAInterviewAutomation\screenshots\Social_Security_Fields_Displayed_2026-12-23T13-28-53-443Z.png
+[2026-12-23T13:28:53.655Z] [INFO] Marital Status selected: Single
+[2026-12-23T13:28:54.371Z] [INFO] Verifying Results page header
+[2026-12-23T13:28:54.999Z] [INFO] Verifying whether Results page banner & its message is displayed or not.
+[2026-12-23T13:28:55.182Z] [INFO] Check whether result fields are containing values or not 
+[2026-12-23T13:28:55.187Z] [INFO] Verifying the Current Savings in Retirement Calculator with What you have saved in Results page 
+[2026-12-23T13:28:55.189Z] [PASS] Current Savings in Retirement Calculator with What you have saved in Results page is verified
+[2026-12-23T13:28:55.191Z] [ERROR] Test failed: Verify retirement calculator submission with Social Security benefits
+[object Object]
+Screenshot saved: D:\IntelliJProjects\ETQAInterviewAutomation\screenshots\FAILED_Verify_retirement_calculator_submission_with_Social_Security_benefits_2026-12-23T13-28-55-192Z.png
+F

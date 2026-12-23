@@ -1,0 +1,9 @@
+.........Console Logs.........
+
+[2026-12-23T13:01:41.969Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T13:01:46.263Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T13:01:46.293Z] [INFO] Cookie consent popup not displayed. Continuing.
+[2026-12-23T13:01:46.648Z] [INFO] Default Values Modal opened.
+[2026-12-23T13:01:50.742Z] [PASS] Default values modal closed successfully using Cancel
+[2026-12-23T13:01:50.743Z] [PASS] Test passed: should close the modal when Cancel is clicked
+.

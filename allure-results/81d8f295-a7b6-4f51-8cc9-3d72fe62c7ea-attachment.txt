@@ -1,6 +1,0 @@
-.........Console Logs.........
-
-[2026-12-21T07:43:06.351Z] [INFO] Navigating to Retirement Calculator
-Screenshot saved: D:\IntelliJProjects\ETQAInterviewAutomation\screenshots\Social_Security_Fields_Hidden_2026-12-21T07-43-22-579Z.png
-[2026-12-21T07:43:22.759Z] [PASS] Test passed: should hide additional Social Security fields when No is selected
-.

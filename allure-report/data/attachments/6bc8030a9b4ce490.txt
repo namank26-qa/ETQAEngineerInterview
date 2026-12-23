@@ -1,6 +1,0 @@
-.........Console Logs.........
-
-Spouse Income entered: $50,000
-Social Security Override Amount entered: $4,500
-Alert: [object Promise]
-.

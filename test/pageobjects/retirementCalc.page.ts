@@ -3,7 +3,6 @@ import Page from './page.js';
 import ElementUtility from '../utils/elementUtility.utils.js';
 import ExceptionUtility from '../utils/exceptionUtility.utils.ts';
 import Logger from '../utils/logger.ts';
-import CaptureScreenshot from '../utils/screenshotUtility.ts';
 import TIMEOUTS from '../constants/timeouts.ts';
 
 class RetirementCalculator extends Page{
@@ -128,113 +127,116 @@ class RetirementCalculator extends Page{
         return $('//div[@id="calculator-results-container"]/h3');
     }
 
+    public get resultMessage() {
+        return $('#result-message');
+    }
+
+
+    public get currentIncomeResult(){
+        return $('#current-income');
+    }
+    public get retirementAmountResult() {
+        return $('#retirement-amount-results');
+    }
+
+    public get currentSavingsResult() {
+        return $('#current-savings-results');
+    }
+
     // --------- Retirement Calculator Action Methods --------- //
 
-    public async rejectCookies(): Promise<void>{
-        try{
-            await this.rejectCookiesBtn.waitForDisplayed({
-                timeout: TIMEOUTS.ELEMENT_WAIT
-            });
-            await this.rejectCookiesBtn.click();
-            console.log('Optional cookies rejected successfully');
-        }
-        catch (error){
-            ExceptionUtility.handleException(error, 'Cookie popup was not displayed or could not be found.');
+    public async rejectCookies(): Promise<void> {
+        try {
+            const cookieButton = this.rejectCookiesBtn;
+
+            if (await cookieButton.isDisplayed()) {
+                await cookieButton.waitForClickable({
+                    timeout: TIMEOUTS.ELEMENT_WAIT
+                });
+
+                await cookieButton.click();
+                Logger.info('Optional cookies rejected successfully');
+            } else {
+                Logger.info('Cookie consent popup not displayed. Continuing.');
+            }
+        } catch (error) {
+            ExceptionUtility.handleException(
+                error,
+                'Rejecting optional cookies'
+            );
         }
     }
 
+
     public async getPageHeading(): Promise<string>{
-        await this.pageHeading.waitForDisplayed();
-        const heading =  this.pageHeading.getText();
-        console.log('Heading of page: '+heading);
-        return heading;
+        try{
+            await this.pageHeading.waitForDisplayed();
+            const heading = await this.pageHeading.getText();
+            return heading;
+        }
+       catch (error){
+            ExceptionUtility.handleException(error,'Page Heading');
+       }
     }
 
     public async getRequiredFieldAlertText(): Promise<string>{
-        await this.requiredFieldAlert.waitForDisplayed();
-        const requiredAlertText = this.requiredFieldAlert.getText();
-        console.log('Alert: '+requiredAlertText);
-        return requiredAlertText;
+        try{
+            await this.requiredFieldAlert.waitForDisplayed();
+            const requiredAlertText = await this.requiredFieldAlert.getText();
+            return requiredAlertText;
+        }
+        catch (error){
+            ExceptionUtility.handleException(error,'Required Field Error Alert');
+        }
+
     }
 
     public async enterCurrentAge(age: string): Promise<void>{
-        await this.inputCurrentAge.setValue(age);
+        await ElementUtility.setInputValue(this.inputCurrentAge,age,"Curret age")
     }
+
     public async enterRetirementAge(retirementAge: string): Promise<void>{
-        await this.inputRetirementAge.setValue(retirementAge);
+
+        await ElementUtility.setInputValue(this.inputRetirementAge,retirementAge,"Retirement Age")
     }
 
-    public async showAlertForInvalidAge(){
-        await this.alertInvalidAge.waitForDisplayed();
-        const ageErrorMessage = await this.alertInvalidAge.getText();
-        console.log(`ErrorMessage: ${ageErrorMessage}`);
-        return ageErrorMessage;
-    }
-    public async enterCurrentIncome(annualIncome: number): Promise<void>{
+    public async showAlertForInvalidAge(): Promise<string>{
         try{
-            await this.inputCurrentIncome.waitForDisplayed();
-            await this.inputCurrentIncome.waitForEnabled();
-
-            await this.inputCurrentIncome.click();
-            await this.inputCurrentIncome.clearValue();
-            await this.inputCurrentIncome.addValue(annualIncome);
-
-            console.log(
-                'Current Income entered:',
-                await this.inputCurrentIncome.getValue()
-            );
+            await this.alertInvalidAge.waitForDisplayed();
+            const ageErrorMessage = await this.alertInvalidAge.getText();
+            return ageErrorMessage;
         }
         catch (error){
-            ExceptionUtility.handleException(error, 'Current income');
+            ExceptionUtility.handleException(error, 'Invalid Age error alert');
         }
+
+    }
+    public async enterCurrentIncome(annualIncome: number): Promise<void>{
+
+          await ElementUtility.setInputValue(this.inputCurrentIncome,annualIncome, 'Current Income');
 
     }
     public async enterSpouseIncome(spouseIncome: number): Promise<void>{
-        try{
-            await this.inputSpouseIncome.waitForDisplayed();
-            await this.inputSpouseIncome.waitForEnabled();
 
-            await this.inputSpouseIncome.click();
-            await this.inputSpouseIncome.clearValue();
-            await this.inputSpouseIncome.addValue(spouseIncome);
-
-            console.log(
-                'Spouse Income entered:',
-                await this.inputSpouseIncome.getValue()
-            );
-        }
-        catch (error){
-            ExceptionUtility.handleException(error, 'Spouse income');
-        }
+            await ElementUtility.setInputValue(this.inputSpouseIncome, spouseIncome, 'Spouse Income');
 
     }
 
     public async enterRetirementSavingsBalance(savingBalance: number): Promise<void>{
-        try{
-            await this.inputCurrentSavingsBalance.waitForDisplayed();
-            await this.inputCurrentSavingsBalance.waitForEnabled();
 
-            await this.inputCurrentSavingsBalance.click();
-            await this.inputCurrentSavingsBalance.clearValue();
-            await this.inputCurrentSavingsBalance.addValue(savingBalance);
-
-            console.log(
-                'Retirement Savings Balance entered:',
-                await this.inputCurrentSavingsBalance.getValue()
-            );
-        }
-        catch (error){
-            ExceptionUtility.handleException(error, 'Retirement savings');
-        }
+            await ElementUtility.setInputValue(
+                this.inputCurrentSavingsBalance,savingBalance,'Retirement Savings Balance');
 
     }
 
     public async enterSavingEachYear(savingEachYear: string): Promise<void>{
-        await this.inputCurrentlySavingEachYear.setValue(savingEachYear);
+
+        await ElementUtility.setInputValue(this.inputCurrentlySavingEachYear,savingEachYear,'Savings Each Year')
     }
 
     public async enterRateOfIncrease(rate: string): Promise<void>{
-        await this.inputRateOfIncrease.setValue(rate);
+
+        await ElementUtility.setInputValue(this.inputRateOfIncrease,rate,'Rate of Increase')
     }
 
     public async selectSocialSecurityBenefits(choice: string): Promise<void>{
@@ -273,23 +275,8 @@ class RetirementCalculator extends Page{
 
 
     public async enterSocialSecurityOverrideAmount(overrideAmount: number){
-        try{
-            await this.inputSocialSecurityOverrideAmount.waitForDisplayed();
-            await this.inputSocialSecurityOverrideAmount.waitForEnabled();
-
-            await this.inputSocialSecurityOverrideAmount.click();
-            await this.inputSocialSecurityOverrideAmount.clearValue();
-            await this.inputSocialSecurityOverrideAmount.addValue(overrideAmount);
-
-            console.log(
-                'Social Security Override Amount entered:',
-                await this.inputSocialSecurityOverrideAmount.getValue()
-            );
-        }
-        catch(error){
-            ExceptionUtility.handleException(error,'Social Security Override Amount');
-        }
-
+            await ElementUtility.setInputValue(
+                this.inputSocialSecurityOverrideAmount,overrideAmount, 'Social Security Override Amount');
     }
 
     // --------- Retirement Calculator Combined Form input --------- //
@@ -311,6 +298,35 @@ class RetirementCalculator extends Page{
         await this.enterSavingEachYear(data.annualSavings);
         await this.enterRateOfIncrease(data.savingsIncreaseRate);
     }
+
+    public async getCurrentIncomeValue():Promise<string>{
+        return await this.currentIncomeResult.getText();
+    }
+
+    public async getRetirementAmount(): Promise<string> {
+        return await this.retirementAmountResult.getText();
+    }
+
+    public async getCurrentSavings(): Promise<string> {
+        return await this.currentSavingsResult.getText();
+    }
+
+
+    public async getSpouseIncomeValue(): Promise<string> {
+        return await this.inputSpouseIncome.getValue();
+    }
+
+    public async getAnnualSavingsValue(): Promise<string> {
+        return await this.inputCurrentlySavingEachYear.getValue(); //inputRateOfIncrease
+    }
+    public async getSavingsIncreaseRateValue(): Promise<string> {
+        return await this.inputRateOfIncrease.getValue();
+    }
+
+    public async getSocialSecurityOverrideAmountValue(): Promise<string> {
+        return await this.inputSocialSecurityOverrideAmount.getValue();
+    }
+
 
 
 
@@ -336,6 +352,11 @@ class RetirementCalculator extends Page{
         }
     }
 
+    public async isDefaultValuesModalDisplayed(): Promise<boolean> {
+        return await this.defaultCalculatorValuesHeading
+            .isDisplayed()
+            .catch(() => false);
+    }
 
     public async getDefaultCalculatorValuesHeading(): Promise<string> {
         try{
@@ -348,32 +369,11 @@ class RetirementCalculator extends Page{
     }
 
     public async enterAdditionalIncome(amount: string): Promise<void> {
-        try{
-            await this.inputAdditionalIncome.waitForDisplayed();
-            await this.inputAdditionalIncome.click();
-            await this.inputAdditionalIncome.clearValue();
-            await this.inputAdditionalIncome.addValue(amount);
-        }
-        catch (error){
-            ExceptionUtility.handleException(error,'Additional income text field');
-        }
-
-
+        await ElementUtility.setInputValue(this.inputAdditionalIncome, amount, 'Additional Income');
     }
 
-
     public async enterRetirementDuration(duration: string): Promise<void> {
-        try{
-            await this.inputRetirementDuration.waitForDisplayed();
-            await this.inputRetirementDuration.click();
-            await this.inputRetirementDuration.clearValue();
-            await this.inputRetirementDuration.addValue(duration);
-        }
-        catch (error){
-            ExceptionUtility.handleException(error,"Retirement Duration");
-        }
-
-
+        await ElementUtility.setInputValue(this.inputRetirementDuration,duration,'Retirement Duration');
     }
     public async selectInflationInclusion(choice: string): Promise<void> {
 
@@ -388,60 +388,45 @@ class RetirementCalculator extends Page{
         catch (error){
             ExceptionUtility.handleException(error, 'Inflation Adjustment choice');
         }
-
     }
 
+    public async enterExpectedInflationRate(expectedInflationRate: string): Promise<void> {
+            await ElementUtility.setInputValue(
+                this.inputExpectedInflationRate,expectedInflationRate,'Expected Inflation Rate');
+    }
+    public async enterFinalRetirementAnnualIncome(finalRetirementAnnualAmount: string): Promise<void> {
 
-    public async enterExpectedInflationRate(rate: string): Promise<void> {
-        try{
-            await this.inputExpectedInflationRate.waitForDisplayed();
-            await this.inputExpectedInflationRate.click();
-            await this.inputExpectedInflationRate.clearValue();
-            await this.inputExpectedInflationRate.addValue(rate);
-        }
-        catch (error){
-            ExceptionUtility.handleException(error,"Expected inflation rate");
-        }
+            await ElementUtility.setInputValue(
+                this.inputFinalRetirementAnnualIncome,finalRetirementAnnualAmount, 'Final Retirement Annual Income');
+    }
+    public async enterPreRetirementROI(preRetirementROI: string): Promise<void> {
+            await ElementUtility.setInputValue(this.inputPreRetirementROI,preRetirementROI,'Pre Retirement ROI');
 
     }
-    public async enterFinalRetirementAnnualIncome(amount: string): Promise<void> {
-        try{
-            await this.inputFinalRetirementAnnualIncome.waitForDisplayed();
-            await this.inputFinalRetirementAnnualIncome.click();
-            await this.inputFinalRetirementAnnualIncome.clearValue();
-            await this.inputFinalRetirementAnnualIncome.addValue(amount);
-        }
-        catch (error){
-            ExceptionUtility.handleException(error,'Final Retirement Annual Income');
-        }
+    public async enterPostRetirementROI(postRetirementROI: string): Promise<void> {
 
-    }
-    public async enterPreRetirementROI(rate: string): Promise<void> {
-        try{
-            await this.inputPreRetirementROI.waitForDisplayed();
-            await this.inputPreRetirementROI.click();
-            await this.inputPreRetirementROI.clearValue();
-            await this.inputPreRetirementROI.addValue(rate);
-        }
-        catch (error){
-            ExceptionUtility.handleException(error,'Pre Retirement ROI');
-        }
-
+            await ElementUtility.setInputValue(this.inputPostRetirementROI,postRetirementROI,'Post Retirement ROI');
     }
 
-    public async enterPostRetirementROI(rate: string): Promise<void> {
-        try{
-
-            await this.inputPostRetirementROI.waitForDisplayed();
-            await this.inputPostRetirementROI.click();
-            await this.inputPostRetirementROI.clearValue();
-            await this.inputPostRetirementROI.addValue(rate);
-        }
-        catch (error){
-            ExceptionUtility.handleException(error, 'Post Retirement ROI')
-        }
+    public async getAdditionalIncomeValue(): Promise<string> {
+        return await this.inputAdditionalIncome.getValue();
     }
 
+    public async getRetirementDurationValue(): Promise<string> {
+        return await this.inputRetirementDuration.getValue();
+    }
+
+    public async getFinalRetirementAnnualIncomeValue(): Promise<string> {
+        return await this.inputFinalRetirementAnnualIncome.getValue();
+    }
+
+    public async getPreRetirementROIValue(): Promise<string> {
+        return await this.inputPreRetirementROI.getValue();
+    }
+
+    public async getPostRetirementROIValue(): Promise<string> {
+        return await this.inputPostRetirementROI.getValue();
+    }
     public async saveDefaultValues(): Promise<void> {
         try{
             await this.btnSaveButton.waitForDisplayed();
@@ -481,18 +466,44 @@ class RetirementCalculator extends Page{
     }
 
     // --------- Result Action Methods --------- //
-    public async getResultHeading(){
-        await this.labelResult.waitForDisplayed({timeout: 5000});
-       const resultHeadingLabel =  await this.labelResult.getText();
-       console.log("Results Heading text: "+ resultHeadingLabel);
-       return resultHeadingLabel;
+    public async getResultHeading():Promise<string>{
+        try{
+            await this.labelResult.waitForDisplayed({timeout:TIMEOUTS.ELEMENT_WAIT});
+            const resultHeadingLabel =  await this.labelResult.getText();
+            return resultHeadingLabel;
+        }
+        catch (error){
+            ExceptionUtility.handleException(error,'Result Page Heading')
+        }
+
     }
 
+    public async getResultMessage(): Promise<string> {
+        await this.resultMessage.waitForDisplayed({
+            timeout: TIMEOUTS.ELEMENT_WAIT
+        });
+        return await this.resultMessage.getText();
+    }
+
+    public async isResultHeadingDisplayed(): Promise<boolean> {
+        return await this.labelResult.isDisplayed().catch(() => false);
+    }
+
+
+
+
     // --------- Navigation to Retirement Calculator page --------- //
-    public open(){
-        Logger.info('Navigating to Retirement Calculator')
-        return super.open('/insights-tools/retirement-calculator.html');
-        Logger.pass('Navigation to Retirement Calculator is completed sucessfully.')
+    public async navigateRetirementCalculator():Promise<void>{
+        try{
+            Logger.info('Navigating to Retirement Calculator')
+            await super.open('/insights-tools/retirement-calculator.html');
+            Logger.pass('Navigation to Retirement Calculator is completed sucessfully.');
+        }
+        catch (error){
+            ExceptionUtility.handleException(
+                error,'Securian Retirement Calculator open')
+        }
+
     }
 
 

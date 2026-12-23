@@ -1,0 +1,9 @@
+.........Console Logs.........
+
+[2026-12-23T07:58:03.548Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T07:58:06.981Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T07:58:06.982Z] [INFO] Passing current age > retirement age.
+[2026-12-23T07:58:11.370Z] [INFO] Verifying the error alert for Invalid age input.
+[2026-12-23T07:58:11.467Z] [PASS] Error alert for invalid age input verified
+[2026-12-23T07:58:11.565Z] [PASS] Test passed: Keeping the current age == retirement age.
+.

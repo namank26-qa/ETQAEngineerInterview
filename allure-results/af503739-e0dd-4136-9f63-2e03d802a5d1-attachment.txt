@@ -1,0 +1,10 @@
+.........Console Logs.........
+
+[2026-12-23T08:36:03.401Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T08:36:25.657Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T08:36:25.658Z] [INFO] Rejecting Optional Cookies
+[2026-12-23T08:36:25.939Z] [INFO] Cookie banner rejected.
+[2026-12-23T08:36:27.864Z] [INFO] Verifying the error alert generated after leaving required fields empty.
+[2026-12-23T08:36:27.924Z] [PASS] Required fields empty error alert verified.
+[2026-12-23T08:36:27.926Z] [PASS] Test passed: Verify retirement calculator submission leaving required details empty.
+.

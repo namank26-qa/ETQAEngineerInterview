@@ -1,8 +1,7 @@
 {
   "name": "ETQAInterviewAutomation",
   "author": {
-    "name": "Naman Kumar",
-    "email": "naman.kumar03@infosys.com"
+    "name": "Naman Kumar"
   },
   "version": "1.0.0",
   "type": "module",
@@ -30,5 +29,8 @@
     "test:defaults": "wdio run ./wdio.conf.ts --spec ./test/specs/defaultValueCalculatorTest.e2e.ts",
     "report:generate": "allure generate ./allure-results",
     "report:open": "allure open ./allure-report"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10"
   }
 }

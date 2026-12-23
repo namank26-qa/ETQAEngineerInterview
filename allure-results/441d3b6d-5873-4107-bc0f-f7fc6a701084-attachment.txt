@@ -1,0 +1,14 @@
+.........Console Logs.........
+
+[2026-12-23T13:28:13.909Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T13:28:17.338Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T13:28:17.368Z] [INFO] Cookie consent popup not displayed. Continuing.
+[2026-12-23T13:28:18.314Z] [INFO] Passing decimal values for income fields.
+[2026-12-23T13:28:19.655Z] [INFO] Passing Decimal values into Current Income text field
+[2026-12-23T13:28:19.699Z] [PASS] Actual current income should be removing the decimal seperator and values not matched.
+[2026-12-23T13:28:22.127Z] [INFO] Verifying Result page should not display.
+[2026-12-23T13:28:22.210Z] [PASS] Form not submitted and Result page is not displayed.
+[2026-12-23T13:28:22.213Z] [ERROR] Test failed: Keeping the current age == retirement age.
+[object Object]
+Screenshot saved: D:\IntelliJProjects\ETQAInterviewAutomation\screenshots\FAILED_Keeping_the_current_age____retirement_age__2026-12-23T13-28-22-215Z.png
+F

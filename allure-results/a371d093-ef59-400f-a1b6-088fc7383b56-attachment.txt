@@ -1,0 +1,8 @@
+.........Console Logs.........
+
+[2026-12-23T13:29:17.932Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T13:29:21.927Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T13:29:22.605Z] [INFO] Cookie consent popup not displayed. Continuing.
+Screenshot saved: D:\IntelliJProjects\ETQAInterviewAutomation\screenshots\Social_Security_Fields_Hidden_2026-12-23T13-29-23-613Z.png
+[2026-12-23T13:29:24.095Z] [PASS] Test passed: should hide additional Social Security fields when No is selected
+.

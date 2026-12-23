@@ -1,0 +1,11 @@
+.........Console Logs.........
+
+[2026-12-23T11:54:30.555Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T11:54:38.197Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T11:54:38.200Z] [INFO] Rejecting Optional Cookies
+[2026-12-23T11:54:39.206Z] [INFO] Cookie banner rejected.
+[2026-12-23T11:54:39.672Z] [INFO] Default Values Modal opened.
+Screenshot saved: D:\IntelliJProjects\ETQAInterviewAutomation\screenshots\Default_Values_Modal_2026-12-23T11-54-40-158Z.png
+[2026-12-23T11:54:40.686Z] [PASS] Default calculator values modal opened successfully
+[2026-12-23T11:54:40.688Z] [PASS] Test passed: should open the default calculator values modal
+.

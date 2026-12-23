@@ -1,0 +1,17 @@
+.........Console Logs.........
+
+[2026-12-23T13:01:50.765Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T13:02:24.469Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T13:02:24.518Z] [INFO] Cookie consent popup not displayed. Continuing.
+[2026-12-23T13:02:25.112Z] [INFO] Default Values Modal opened.
+[2026-12-23T13:02:26.431Z] [INFO] Selecting Inflation adjustment as: Yes
+[2026-12-23T13:02:28.741Z] [INFO] Default values saved, Pre-Retirement calculator screen should be appeared.
+[2026-12-23T13:02:29.270Z] [PASS] Default values saved successfully
+[2026-12-23T13:02:29.310Z] [PASS] Pre-retirement calculator appeared again after Default values calculator modal closed.
+[2026-12-23T13:02:29.913Z] [INFO] Default Values Modal opened.
+[2026-12-23T13:02:30.521Z] [PASS] Updated default calculator values persisted after reopening the modal.
+[2026-12-23T13:02:30.522Z] [PASS] Updated default calculator values saved successfully
+[2026-12-23T13:02:30.524Z] [ERROR] Test failed: Fill the default values with including inflation adjustment
+[object Object]
+Screenshot saved: D:\IntelliJProjects\ETQAInterviewAutomation\screenshots\FAILED_Fill_the_default_values_with_including_inflation_adjustment_2026-12-23T13-02-30-525Z.png
+F

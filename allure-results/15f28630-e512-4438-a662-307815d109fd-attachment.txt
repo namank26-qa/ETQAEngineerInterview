@@ -1,9 +1,0 @@
-.........Console Logs.........
-
-[2026-12-21T07:22:48.558Z] [INFO] Navigating to Retirement Calculator
-Current Income entered: $95,000
-Retirement Savings Balance entered: $40,000
-[2026-12-21T07:22:57.812Z] [INFO] Marital Status selected: Single
-Results Heading text: Results
-[2026-12-21T07:22:59.947Z] [PASS] Test passed: Verify retirement calculator submission only filling required details.
-.

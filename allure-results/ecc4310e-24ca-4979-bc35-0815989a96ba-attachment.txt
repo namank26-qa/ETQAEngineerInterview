@@ -1,0 +1,10 @@
+.........Console Logs.........
+
+[2026-12-23T07:57:55.165Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T07:57:59.477Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T07:57:59.479Z] [INFO] Passing current age > retirement age.
+[2026-12-23T07:58:01.067Z] [INFO] Passing the 0 for fields like income, saving balance, rate
+[2026-12-23T07:58:03.415Z] [INFO] Verifying the error alert for Invalid age input.
+[2026-12-23T07:58:03.476Z] [PASS] Error alert for invalid age input verified
+[2026-12-23T07:58:03.535Z] [PASS] Test passed: Verify field values with boundary values in Retirement Calculator
+.

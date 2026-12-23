@@ -1,0 +1,10 @@
+.........Console Logs.........
+
+[2026-12-23T07:05:02.992Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T07:05:06.240Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T07:05:08.737Z] [INFO] Marital Status selected: Single
+Results Heading text: 
+[2026-12-23T07:05:09.759Z] [ERROR] Test failed: Verify retirement calculator submission only filling required details.
+[object Object]
+Screenshot saved: D:\IntelliJProjects\ETQAInterviewAutomation\screenshots\FAILED_Verify_retirement_calculator_submission_only_filling_required_details__2026-12-23T07-05-09-760Z.png
+F

@@ -1,7 +1,0 @@
-.........Console Logs.........
-
-[2026-12-20T19:47:24.290Z] [INFO] Navigating to Retirement Calculator
-[2026-12-20T19:47:33.469Z] [INFO] Default Values Modal opened.
-[2026-12-20T19:48:09.130Z] [PASS] Default values modal closed successfully using Cancel
-[2026-12-20T19:48:09.132Z] [PASS] Test passed: undefined
-.

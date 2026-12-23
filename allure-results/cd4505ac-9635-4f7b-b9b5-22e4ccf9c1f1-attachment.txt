@@ -1,5 +1,0 @@
-.........Console Logs.........
-
-Optional cookies rejected successfully
-Heading of page: [object Promise]
-.

@@ -1,0 +1,17 @@
+.........Console Logs.........
+
+[2026-12-23T13:03:57.647Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T13:04:01.161Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T13:04:01.202Z] [INFO] Cookie consent popup not displayed. Continuing.
+[2026-12-23T13:04:08.070Z] [INFO] Selecting Inflation adjustment as: No
+[2026-12-23T13:04:10.290Z] [PASS] Default values saved successfully
+[2026-12-23T13:04:10.675Z] [INFO] Verifying Results page header
+[2026-12-23T13:04:11.274Z] [INFO] Verifying whether Results page banner & its message is displayed or not.
+[2026-12-23T13:04:11.476Z] [INFO] Check whether result fields are containing values or not 
+[2026-12-23T13:04:11.478Z] [INFO] Verifying the Current Savings in Retirement Calculator with What you have saved in Results page 
+[2026-12-23T13:04:11.480Z] [PASS] Current Savings in Retirement Calculator with What you have saved in Results page is verified
+Screenshot saved: D:\IntelliJProjects\ETQAInterviewAutomation\screenshots\Retirement_Calculation_Results_2026-12-23T13-04-11-481Z.png
+[2026-12-23T13:04:11.725Z] [ERROR] Test failed: Fill the default values with non including inflation adjustment
+[object Object]
+Screenshot saved: D:\IntelliJProjects\ETQAInterviewAutomation\screenshots\FAILED_Fill_the_default_values_with_non_including_inflation_adjustment_2026-12-23T13-04-11-726Z.png
+F

@@ -1,0 +1,8 @@
+.........Console Logs.........
+
+[2026-12-23T11:54:40.792Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T11:54:44.461Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T11:54:46.290Z] [INFO] Default Values Modal opened.
+[2026-12-23T11:54:50.363Z] [PASS] Default values modal closed successfully using Cancel
+[2026-12-23T11:54:50.364Z] [PASS] Test passed: should close the modal when Cancel is clicked
+.

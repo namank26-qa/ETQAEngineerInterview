@@ -1,0 +1,11 @@
+.........Console Logs.........
+
+[2026-12-23T13:02:58.814Z] [INFO] Navigating to Retirement Calculator
+[2026-12-23T13:03:02.425Z] [PASS] Navigation to Retirement Calculator is completed sucessfully.
+[2026-12-23T13:03:02.458Z] [INFO] Cookie consent popup not displayed. Continuing.
+[2026-12-23T13:03:02.461Z] [INFO] Passing current age > retirement age.
+[2026-12-23T13:03:06.151Z] [INFO] Verifying Result page should not display.
+[2026-12-23T13:03:06.176Z] [PASS] Form not submitted and Result page is not displayed.
+[2026-12-23T13:03:06.177Z] [INFO] Verifying the error alert for Invalid age input.
+[2026-12-23T13:03:06.250Z] [PASS] Test passed: Keeping the current age == retirement age.
+.

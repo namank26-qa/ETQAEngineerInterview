@@ -3,15 +3,18 @@ import { expect } from '@wdio/globals';
 import RetirementCalculator from '../pageobjects/retirementCalc.page.js';
 import ScreenshotUtility from '../utils/screenshotUtility.js';
 import Logger from '../utils/logger.js';
-import defaultValues from "../testdata/defaultValuesTestData.data.json";
+import defaultValues from '../testdata/defaultValuesTestData.data.json' with {type: 'json'};
+import TestDataValidator from '../utils/testDataValidator.utils.js';
+TestDataValidator.validateRetirementCalculatorData(defaultValues);
+
 
 describe('Securian Retirement Calculator: Default Values Modal', () => {
 
-    it('should open the default calculator values modal', async () => {
-
-        await RetirementCalculator.open();
-        Logger.info('Rejecting Optional Cookies');
+    beforeEach(async () => {
+        await RetirementCalculator.navigateRetirementCalculator();
         await RetirementCalculator.rejectCookies();
+    });
+    it('should open the default calculator values modal', async () => {
 
         await RetirementCalculator.clickAdjustDefaultValues();
 
@@ -28,10 +31,6 @@ describe('Securian Retirement Calculator: Default Values Modal', () => {
     });
 
     it('should close the modal when Cancel is clicked', async () => {
-
-        await RetirementCalculator.open();
-
-
         await RetirementCalculator.clickAdjustDefaultValues();
 
         const heading =
@@ -49,8 +48,6 @@ describe('Securian Retirement Calculator: Default Values Modal', () => {
     defaultValuesTestData.forEach((data)=>{
     it(data.testCase, async () => {
 
-        await RetirementCalculator.open();
-
         await RetirementCalculator.clickAdjustDefaultValues();
 
         await RetirementCalculator.fillDefaultValuesForm({
@@ -63,11 +60,36 @@ describe('Securian Retirement Calculator: Default Values Modal', () => {
             postRetirementROI: data.postRetirementROI,
         });
 
+
+        Logger.info("Default values saved, Pre-Retirement calculator screen should be appeared.")
         await RetirementCalculator.saveDefaultValues();
 
-        const heading = await RetirementCalculator.getPageHeading();
+        expect(await RetirementCalculator.isDefaultValuesModalDisplayed())
+            .toBe(false);
+        Logger.pass("Pre-retirement calculator appeared again after Default values calculator modal closed.")
 
-        expect(heading).toBe('Pre-retirement calculator');
+        await RetirementCalculator.clickAdjustDefaultValues();
+        const reopenedModalHeading =
+            await RetirementCalculator.getDefaultCalculatorValuesHeading();
+        expect(reopenedModalHeading).toBe('Default calculator values');
+
+
+        expect(await RetirementCalculator.getAdditionalIncomeValue())
+            .toBe(`$${Number(data.additionalIncome).toLocaleString('en-US')}`);
+
+        expect(await RetirementCalculator.getRetirementDurationValue())
+            .toBe(data.retirementDuration);
+
+        expect(await RetirementCalculator.getFinalRetirementAnnualIncomeValue())
+            .toBe(`${data.finalPostRetirementAnnualIncome}%`);
+
+        expect(await RetirementCalculator.getPreRetirementROIValue())
+            .toBe(`${data.preRetirementROI}%`);
+
+        expect(await RetirementCalculator.getPostRetirementROIValue())
+            .toBe(`${data.postRetirementROI}%`);
+
+        Logger.pass('Updated default calculator values persisted after reopening the modal.');
 
         Logger.pass('Updated default calculator values saved successfully');
     });

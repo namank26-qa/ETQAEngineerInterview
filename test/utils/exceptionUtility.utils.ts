@@ -1,5 +1,4 @@
-import {$} from '@wdio/globals';
-import {ChainablePromiseElement} from 'webdriverio';
+import Logger from '../utils/logger.ts';
 
 class ExceptionUtility{
     public static handleException(
@@ -12,7 +11,7 @@ class ExceptionUtility{
 
         const message = `Exception occurred in ${methodName}: ${errorMessage}`;
 
-        console.error(message);
+        Logger.error(message);
 
         throw new Error(message, { cause: error });
     }

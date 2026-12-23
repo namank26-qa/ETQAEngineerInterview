@@ -1,6 +1,0 @@
-.........Console Logs.........
-
-[2026-12-20T19:49:51.868Z] [INFO] Navigating to Retirement Calculator
-Screenshot saved: D:\IntelliJProjects\ETQAInterviewAutomation\screenshots\Social_Security_Fields_Hidden_2026-12-20T19-49-56-835Z.png
-[2026-12-20T19:49:57.001Z] [PASS] Test passed: undefined
-.
